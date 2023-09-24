@@ -1,0 +1,38 @@
+# Welcome to the Notis Wiki
+
+## About Notis
+
+Notis is a cutting-edge private messenger that harnesses the power of the Nostr protocol to provide you with secure and efficient communication. Whether you're chatting with friends, colleagues, or family, Notis ensures your conversations stay private and protected.
+
+## Features
+
+### Contacts List
+Easily manage your contacts within Notis. Add, organize, and stay connected with friends and colleagues effortlessly.
+
+### Group Chats
+Create and join group chats with your favorite people. Discuss projects, plan events, or simply catch up with friends in a single conversation.
+
+### Secure Payments
+Send and receive payments securely through Notis. Split bills, pay your share of the rent, or settle debts with friends without leaving the app.
+
+### Multimedia Sharing
+Share photos, videos, and audio messages seamlessly. Keep your conversations engaging with rich media support.
+
+### Customization
+Personalize your Notis experience. Choose from various themes and customization options to make the app truly yours.
+
+## Getting Started
+
+To start using Notis, follow these simple steps:
+
+1. **Get a Nostr Key pairs**: Visit [this documentation](https://your-website.com/notis) for information on how to obtain keys
+2. **Visit our site and log in**: Visit [notis.com](http://163.11.236.128) and log in using your private key
+3. **Add Contacts**: Start by adding contacts to your list. You can also invite friends to join Notis.
+4. **Start Chatting**: Begin your private and secure conversations with friends and colleagues.
+5. **Explore Features**: Discover all the features Notis has to offer to enhance your messaging experience.
+
+## Documentation
+
+For detailed information about Notis, including FAQs, troubleshooting guides, and developer resources, please refer to our [Documentation](https://github.com/your-organization/notis/wiki).
+
+Join the Notis community and experience the future of private messaging today!
