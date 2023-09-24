@@ -6,7 +6,7 @@ Notis is a cutting-edge private messenger that harnesses the power of the Nostr 
 
 ## Features
 
-### :iphone: Contacts List
+### 📱 Contacts List
 Easily manage your contacts within Notis. Add, organize, and stay connected with friends and colleagues effortlessly.
 
 ### 💬 Group Chats
