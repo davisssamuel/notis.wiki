@@ -1,8 +1,6 @@
 [Home](https://github.com/davisssamuel/notis/wiki)
 
 [Docs](https://github.com/davisssamuel/notis/wiki/Docs)
-- Technical Notes
-  - [Relay Implementation](https://github.com/davisssamuel/notis/wiki/Relay-Implementation)
 - Research
   - Davis
     - [Private Messaging Service](https://github.com/davisssamuel/notis/wiki/Davis:-Private-Messaging-Service)
