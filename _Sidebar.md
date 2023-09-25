@@ -1,6 +1,6 @@
 # Navigation
 
-[Home]()
+[Home](https://github.com/davisssamuel/notis/wiki)
 
 [Docs]()
 
