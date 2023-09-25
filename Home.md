@@ -1,8 +1,6 @@
-# Notis
-
 ## About
 
-Notis is a cutting-edge private messenger that harnesses the power of the Nostr protocol to provide you with secure and efficient communication. Whether you're chatting with friends, colleagues, or family, Notis ensures your conversations stay private and protected. Visit the [wiki](https://github.com/davisssamuel/notis/wiki) for more detailed information.
+Notis is a cutting-edge private messenger that harnesses the power of the Nostr protocol to provide you with secure and efficient communication. Whether you're chatting with friends, colleagues, or family, Notis ensures your conversations stay private and protected.
 
 ## Features
 
@@ -29,3 +27,7 @@ To get started using Notis, follow these steps:
 - Login to [Notis](http://163.11.236.128) with your private key
 - Start Chatting
 - Invite your friends to join Notis!
+
+## Documentation
+
+For detailed information about Notis, including FAQs, troubleshooting guides, and developer resources, please refer to the Notis [docs](https://github.com/davisssamuel/notis/wiki/Docs).
