@@ -3,7 +3,7 @@ Welcome to the Notis Docs, your go-to resource for comprehensive documentation o
 # Getting Started
 If you do not already have a Nostr Key Pair, there are many options available for creating a key pair in order to use Notis. Any of the following methods will work, but we do recommend using our app's built-in key pair generator.
 
-## 1. Using Notis to Generate a New Key Pair
+## Using Notis to Generate a New Key Pair
 
 TODO: implement and document Notis key pair generator
 
@@ -12,7 +12,7 @@ General Idea:
 - If they press `Generate Key Pair`, then a popup will appear with their private key and LOTS OF WARNING REMINDERS telling them to save it or their account is lost
 - Once they press `continue` they are automatically logged in to the app and can start using it, but are reminded to edit their profile and add a name a picture
 
-## 2. Using nos2x to Generate a New Key Pair
+## Using nos2x to Generate a New Key Pair
 NOTE: a Chromium-based web browser is required for this step
 
 Install the [nos2x](https://chrome.google.com/webstore/detail/nos2x/kpgefcfmnafjgpblomihpgmejjdanjjp) extension
