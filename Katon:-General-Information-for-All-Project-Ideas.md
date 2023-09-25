@@ -1,5 +1,3 @@
-# General Information for all Project Ideas
-
 ## NIPs
 
 **NIP-05: Mapping Nostr Keys to DNS-Based Internet Identifiers**
