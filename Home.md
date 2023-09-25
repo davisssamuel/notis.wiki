@@ -29,7 +29,7 @@
 
 
 # Getting Started
-If you do not already have a Nostr Key Pair, there are many options available to you for creating a key pair to use in Notis. Any of the following methods will work, but we do recommend using our app's build-in key pair generator.
+If you do not already have a Nostr Key Pair, there are many options available for creating a key pair in order to use Notis. Any of the following methods will work, but we do recommend using our app's built-in key pair generator.
 
 ## 1. Using Notis to Generate a New Key Pair
 
@@ -41,16 +41,6 @@ General Idea:
 - Once they press `continue` they are automatically logged in to the app and can start using it, but are reminded to edit their profile and add a name a picture
 
 ## 2. Using nos2x to Generate a New Key Pair
-# Notis
-Cedarville University's Senior Design Project based on the [Nostr](https://nostr.com) protocol
-
-## Getting Started with Nostr
-The following is a comprehensive tutorial for setting up an account (public/private key pair) in order to use various Nostr clients.
-
-### Choosing a Client
-There are several different Nostr clients that make use of Nostr's many features and capabilities. Many are available as a web application and for both iOS and Android devices. A comprehensive list can be found [here](https://www.nostrapps.com). Some clients allow you to set up a key pair in-app. There is nothing wrong with doing it this way, but we do reccomend using a web-browser as outlined in [the following](#creating-a-key-pair) step for consistency's sake.
-
-### Creating a Key Pair
 NOTE: a Chromium-based web browser is required for this step
 
 Install the [nos2x](https://chrome.google.com/webstore/detail/nos2x/kpgefcfmnafjgpblomihpgmejjdanjjp) extension
