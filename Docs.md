@@ -1,1 +1,1 @@
-DOCS GO HERE
+# Welcome to the Nostr Docs
