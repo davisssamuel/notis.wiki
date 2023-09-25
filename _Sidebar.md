@@ -7,7 +7,7 @@
 [Technical Notes](github.com/davisssamuel/notis/wiki#technical-notes)
 - [Decoding Keys](https://github.com/davisssamuel/notis/wiki#decoding-keys)
 - [Setting Up a Proxy Server](https://github.com/davisssamuel/notis/wiki#setting-up-a-proxy-server)
-- [Relay Implementation](https://github.com/davisssamuel/notis/wiki/Relay-Implementation)
+- [Relay Implementation](https://github.com/davisssamuel/notis/wiki#relay-implementation)
 
 Research
   - Davis
