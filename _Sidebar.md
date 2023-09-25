@@ -1,12 +1,14 @@
 - [Home](https://github.com/davisssamuel/notis/wiki)
 - [Docs](https://github.com/davisssamuel/notis/wiki/Docs) 
 ***
-# [Getting Started](https://github.com/davisssamuel/notis/wiki#getting-started)
-# [Technical Notes](github.com/davisssamuel/notis/wiki#technical-notes)
-  - [Decoding Keys](https://github.com/davisssamuel/notis/wiki/Decoding-Keys)
-  - [Setting Up a Proxy Server](https://github.com/davisssamuel/notis/wiki/Setting-Up-a-Proxy-Server)
-  - [Relay Implementation](https://github.com/davisssamuel/notis/wiki/Relay-Implementation)
-- Research
+
+[Getting Started](https://github.com/davisssamuel/notis/wiki#getting-started)
+[Technical Notes](github.com/davisssamuel/notis/wiki#technical-notes)
+- [Decoding Keys](https://github.com/davisssamuel/notis/wiki/Decoding-Keys)
+- [Setting Up a Proxy Server](https://github.com/davisssamuel/notis/wiki/Setting-Up-a-Proxy-Server)
+- [Relay Implementation](https://github.com/davisssamuel/notis/wiki/Relay-Implementation)
+
+Research
   - Davis
     - [Private Messaging Service](https://github.com/davisssamuel/notis/wiki/Davis:-Private-Messaging-Service)
   - Katon
