@@ -18,24 +18,24 @@
 2. podman start [container name]
 3. podman stop [container name]
 4. podman rm [container name]
-# GO installation
+## GO installation
 1. sudo apt update -y
 2. sudo apt install golang -y
 3. go --version
-# NOSCL Installation
+## NOSCL Installation
 **USED TO TEST THE RELAY**
 go install github.com/fiatjaf/noscl@latest
-# Noscl Usage
+## Noscl Usage
 1. cd go/bin
 2. ./noscl relay add ws://localhost:7000 (adds the local host relay)
 3. ./noscl key-gen (used to generate a hex key to send messages)
 4 ./noscl setprivate <hex private key>
 5. ./noscl publish "hello world" (publishes messages to whatever relays have been added using the previous command)
-# SqLite Installation
+## SqLite Installation
 1. sudo apt update
 2. sudo apt install sqlite3
 3. sqlite3 --version
-# SqLite Useful Commands
+## SqLite Useful Commands
 **These commands apply to the data.db file that logs events on the relay which is located at nostr-rs-relay/data**
 1. sqlite3 nostr.db
 2. .help
