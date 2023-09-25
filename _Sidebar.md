@@ -14,7 +14,7 @@
   - Katon
     - [Interesting Info](https://github.com/davisssamuel/notis/wiki/Katon:-Interesting-Info)
     - [Lightning Zaps Info](https://github.com/davisssamuel/notis/wiki/Katon:-Lightning-Info)
-    - [relay Resources]()
+    - [Relay Resources](https://github.com/davisssamuel/notis/wiki/Katon:-Relay-Resources)
   - Lees
     - [BAND Clone](https://github.com/davisssamuel/notis/wiki/Lees:-BAND-Clone)
   - Lyall
