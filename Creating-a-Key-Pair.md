@@ -5,8 +5,8 @@ TODO: implement it and document it
 
 General Idea:
 - At login, the user has the option to paste a private key, or generate a new key pair
-- If they press `Generate Key Pair`, then a popup will appear with they private key and LOTS OF WARNING REMINDERS telling them to save it or their account is lost
-- Once they press `continue`m they are automatically logged in to the app and can start using it, but are reminded to edit their profile and add a name a picture
+- If they press `Generate Key Pair`, then a popup will appear with their private key and LOTS OF WARNING REMINDERS telling them to save it or their account is lost
+- Once they press `continue` they are automatically logged in to the app and can start using it, but are reminded to edit their profile and add a name a picture
 
 ## 2. Use nos2x to Generate a New Key Pair
 NOTE: a Chromium-based web browser is required for this step
