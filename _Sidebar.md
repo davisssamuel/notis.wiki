@@ -5,8 +5,8 @@
 [Getting Started](https://github.com/davisssamuel/notis/wiki#getting-started)
 
 [Technical Notes](github.com/davisssamuel/notis/wiki#technical-notes)
-- [Decoding Keys](https://github.com/davisssamuel/notis/wiki/Decoding-Keys)
-- [Setting Up a Proxy Server](https://github.com/davisssamuel/notis/wiki/Setting-Up-a-Proxy-Server)
+- [Decoding Keys](https://github.com/davisssamuel/notis/wiki#decoding-keys)
+- [Setting Up a Proxy Server](https://github.com/davisssamuel/notis/wiki#setting-up-a-proxy-server)
 - [Relay Implementation](https://github.com/davisssamuel/notis/wiki/Relay-Implementation)
 
 Research
