@@ -1,5 +1,3 @@
-# Navigation
-
 [Home](https://github.com/davisssamuel/notis/wiki)
 
 [Docs](https://github.com/davisssamuel/notis/wiki/Docs)
