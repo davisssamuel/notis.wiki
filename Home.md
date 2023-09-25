@@ -25,7 +25,7 @@ Personalize your Notis experience. Choose from various themes and customization 
 
 To start using Notis, follow these simple steps:
 
-- **_Create a Nostr Key pair_**: Visit [this documentation](https://your-website.com/notis) for information on how to obtain keys
+- **_Create a Nostr Key pair_**: Visit [this documentation](https://github.com/davisssamuel/notis/wiki/Creating-a-Key-Pair) for information on how to obtain keys
 - **_Visit our site and log in_**: Visit [notis.com](http://163.11.236.128) and log in using your private key
 - **_Add Contacts_**: Start by adding contacts to your list. You can also invite friends to join Notis.
 - **_Start Chatting_**: Begin your private and secure conversations with friends and colleagues.
