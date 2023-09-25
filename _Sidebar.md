@@ -4,6 +4,6 @@
 
 [Docs](https://github.com/davisssamuel/notis/wiki/Docs)
 - _Getting Started_
-  - [Creating a Key Pair](https://github.com/davisssamuel/notis/wiki/Getting-Started#creating-a-nostr-key-pair)
+  - [Creating a Key Pair](https://github.com/davisssamuel/notis/wiki/Creating-a-Key-Pair)
 
 [FAQs](https://github.com/davisssamuel/notis/wiki/FAQs)
