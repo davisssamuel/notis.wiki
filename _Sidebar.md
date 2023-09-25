@@ -1,5 +1,4 @@
-- [Home](https://github.com/davisssamuel/notis/wiki)
-- [Docs](https://github.com/davisssamuel/notis/wiki/temp)
+[Old Docs Landing Page](https://github.com/davisssamuel/notis/wiki/temp)
 ***
 
 [Getting Started](https://github.com/davisssamuel/notis/wiki#getting-started)
