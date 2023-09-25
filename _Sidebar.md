@@ -12,6 +12,7 @@
   - Davis
     - [Private Messaging Service](https://github.com/davisssamuel/notis/wiki/Private-Messaging-Service)
   - Katon
+    - [Interesting Info](https://github.com/davisssamuel/notis/wiki/Katon:-Interesting-Info)
   - Lees
     - [BAND Clone](https://github.com/davisssamuel/notis/wiki/BAND-Clone)
   - Lyall
