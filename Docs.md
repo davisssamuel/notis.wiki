@@ -8,6 +8,7 @@ Welcome to the Notis Docs, your go-to resource for comprehensive documentation o
 ## Technical Notes
 - [Decoding Keys](https://github.com/davisssamuel/notis/wiki/Decoding-Keys)
 - [Setting Up a Proxy Server](https://github.com/davisssamuel/notis/wiki/Setting-Up-a-Proxy-Server)
+- [Relay Implementation](https://github.com/davisssamuel/notis/wiki/Relay-Implementation)
 
 ## Research
 
