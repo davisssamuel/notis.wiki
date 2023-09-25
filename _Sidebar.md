@@ -6,9 +6,13 @@
 - [Relay Implementation](https://github.com/davisssamuel/notis/wiki#relay-implementation)
 
 **[Research](https://github.com/davisssamuel/notis/wiki#research)**
+
 <Davis>
+
 - [Private Messaging Service](https://github.com/davisssamuel/notis/wiki/Davis:-Private-Messaging-Service)
+
 <Katon>
+
 - [Interesting Info](https://github.com/davisssamuel/notis/wiki/Katon:-Interesting-Info)
 - [Lightning Zaps Info](https://github.com/davisssamuel/notis/wiki/Katon:-Lightning-Info)
 - [Relay Resources](https://github.com/davisssamuel/notis/wiki/Katon:-Relay-Resources)
