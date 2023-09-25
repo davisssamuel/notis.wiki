@@ -1,1 +1,1 @@
-## Create a Nostr Key Pair
+## Creating a Nostr Key Pair
