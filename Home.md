@@ -28,6 +28,7 @@
 
 ***
 
+
 # Getting Started
 If you do not already have a Nostr Key Pair, there are many options available to you for creating a key pair to use in Notis. Any of the following methods will work, but we do recommend using our app's build-in key pair generator.
 ## 1. Use Notis to Generate a New Key Pair
@@ -61,3 +62,7 @@ Install the [nos2x](https://chrome.google.com/webstore/detail/nos2x/kpgefcfmnafj
 Assuming you do not already have key pair, press the `generate`. If you do already have a key pair, paste your private key into the field to the left of `generate`. Click `save` to save the key pair into the extension. Congratulations! You now have a Nostr "account."
 
 NOTE: You do not have change anything in `preferred relays` unless you prefer to use a certain set of relays. We will not delve into this since it is not nescessary for getting started with Nostr.
+
+
+# Technical Notes
+
