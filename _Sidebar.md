@@ -18,6 +18,7 @@
     - [Bible Idea](https://github.com/davisssamuel/notis/wiki/Bible-Idea)
     - [YikYak Clone](https://github.com/davisssamuel/notis/wiki/YikYak-Clone)
     - [Relay Setup](https://github.com/davisssamuel/notis/wiki/Relay-Setup)
+    - [Rust](https://github.com/davisssamuel/notis/wiki/Rust)
     - [References](https://github.com/davisssamuel/notis/wiki/References)
 
 [FAQs](https://github.com/davisssamuel/notis/wiki/FAQs)
