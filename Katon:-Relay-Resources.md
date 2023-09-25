@@ -2,3 +2,5 @@ https://habla-news.translate.goog/a/naddr1qqxnzd3c8qenvdfhxqcryd33qyf8wumn8ghj7u
 
 NGINX Info:
 https://www.youtube.com/watch?v=WuH0T9FHDZ4
+How to install:
+https://www.youtube.com/watch?v=7VAI73roXaY
