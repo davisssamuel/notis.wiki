@@ -15,5 +15,6 @@
   - Lees
     - [BAND Clone](https://github.com/davisssamuel/notis/wiki/BAND-Clone)
   - Lyall
+    - [Bible Idea](https://github.com/davisssamuel/notis/wiki/Bible-Idea)
 
 [FAQs](https://github.com/davisssamuel/notis/wiki/FAQs)
