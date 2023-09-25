@@ -1,6 +1,3 @@
-[Old Docs Landing Page](https://github.com/davisssamuel/notis/wiki/temp)
-***
-
 [Getting Started](https://github.com/davisssamuel/notis/wiki#getting-started)
 
 [Technical Notes](github.com/davisssamuel/notis/wiki#technical-notes)
