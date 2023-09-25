@@ -1,6 +1,6 @@
-[Home](https://github.com/davisssamuel/notis/wiki)
-
-[Docs](https://github.com/davisssamuel/notis/wiki/Docs)
+- [Home](https://github.com/davisssamuel/notis/wiki)
+- [Docs](https://github.com/davisssamuel/notis/wiki/Docs) 
+***
 # [Getting Started](https://github.com/davisssamuel/notis/wiki#getting-started)
 - Technical Notes
   - [Decoding Keys](https://github.com/davisssamuel/notis/wiki/Decoding-Keys)
