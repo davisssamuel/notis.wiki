@@ -2,7 +2,7 @@
 
 **[FAQs](https://github.com/davisssamuel/notis/wiki#faqs)**
 
-**[Technical Notes](github.com/davisssamuel/notis/wiki#technical-notes)**
+**[Technical Notes](https://github.com/davisssamuel/notis/wiki#technical-notes)**
 - [Decoding Keys](https://github.com/davisssamuel/notis/wiki#decoding-keys)
 - [Setting Up a Proxy Server](https://github.com/davisssamuel/notis/wiki#setting-up-a-proxy-server)
 - [Relay Implementation](https://github.com/davisssamuel/notis/wiki#relay-implementation)
