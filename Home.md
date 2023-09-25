@@ -1,8 +1,6 @@
 [Home](https://github.com/davisssamuel/notis/wiki)
 
 [Docs](https://github.com/davisssamuel/notis/wiki/Docs)
-- Getting Started
-  - [Creating a Key Pair](https://github.com/davisssamuel/notis/wiki/Creating-a-Key-Pair)
 - Technical Notes
   - [Decoding Keys](https://github.com/davisssamuel/notis/wiki/Decoding-Keys)
   - [Setting Up a Proxy Server](https://github.com/davisssamuel/notis/wiki/Setting-Up-a-Proxy-Server)
