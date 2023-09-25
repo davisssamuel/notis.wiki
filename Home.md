@@ -301,4 +301,6 @@ For example:
 4. .databases (check the number of databases)
 5. sqlite3 nostr.db 'SELECT * FROM event' (shows all the information located in the event table for the nostr.database)
 
+***
+
 # Research
