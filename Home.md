@@ -91,23 +91,6 @@ bun create react-app [name]
 
 This should create a directory named whatever you put in `[name]`
 
-Next, we need to create a bacj script file to run `bun start` in the proper directory so that our service can easity restart the app if needed. To do so:
-
-```
-nano run.sh
-```
-
-Paste the following code into th script file:
-
-```bash
-#! /bin/bash
-source ${HOME}/.bashrc
-
-cd /home/notis/Code/notis/code/frontend
-export NODE_ENV=development
-bun start
-```
-
 Next, create a .service file to always have the Bun app running
 
 ```
@@ -129,15 +112,14 @@ Type=simple
 Restart=always
 RestartSec=1
 User=notis
-ExecStart=[path/to/script]/run.sh
+WorkingDirectory=/home/notis/Project/notis/code/frontend
+ExecStart=/home/notis/.bun/bin.bun start
 
 [Install]
 WantedBy=multi-user.target
 ```
 
 Note that you may have to change the `User` line to whatever user the Bun application is running on.
-
-Also, `ExecStart` may need to be changed based on where your script is located. For this example, our `run.sh` script is located in `/home/notis/Code/notis/code/scripts/run.sh`
 
 To start the service, run the following two commands to (1) enable the service, and (2) automatically start the service when the machine boots up:
 
@@ -157,17 +139,21 @@ Which, if you were successful in the previous steps, should output:
 ```
 ● notis.service - Notis Development Webserver
      Loaded: loaded (/lib/systemd/system/notis.service; enabled; vendor preset: enabled)
-     Active: active (running) since Wed 2023-09-20 16:30:56 EDT; 11min ago
-   Main PID: 33398 (run.sh)
-      Tasks: 44 (limit: 19089)
-     Memory: 341.5M
-        CPU: 14.416s
+     Active: active (running) since Mon 2023-09-25 18:19:31 EDT; 1s ago
+   Main PID: 112949 (bun)
+      Tasks: 27 (limit: 19089)
+     Memory: 123.2M
+        CPU: 1.993s
      CGroup: /system.slice/notis.service
-             ├─33398 /bin/bash /home/notis/Code/notis/code/scripts/run.sh
-             ├─33399 "npm start" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ""
-             ├─33415 sh -c "react-scripts start"
-             ├─33416 node /home/notis/Code/notis/code/frontend/node_modules/.bin/react-scripts start
-             └─33427 /usr/local/bin/node /home/notis/Code/notis/code/frontend/node_modules/react-scripts/scripts/start.js
+             ├─112949 /home/notis/.bun/bin/bun start
+             ├─112953 node /home/notis/Project/notis/code/frontend/node_modules/.bin/react-scripts start
+             └─112964 /usr/local/bin/node /home/notis/Project/notis/code/frontend/node_modules/react-scripts/scripts/start.js
+
+Sep 25 18:19:31 notis systemd[1]: Started Notis Development Webserver.
+Sep 25 18:19:31 notis bun[112949]: $ react-scripts start
+Sep 25 18:19:32 notis bun[112964]: (node:112964) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddlewa>
+Sep 25 18:19:32 notis bun[112964]: (Use `node --trace-deprecation ...` to show where the warning was created)
+Sep 25 18:19:32 notis bun[112964]: (node:112964) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddle>
 ```
 
 NOTE: If you notice the webserver seems outdated, like you are making changes and they are not showing up, run:
