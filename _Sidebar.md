@@ -8,5 +8,11 @@
 - _Technical Notes_
   - [Decoding Keys](https://github.com/davisssamuel/notis/wiki/Decoding-Keys)
   - [Setting Up a Proxy Server](https://github.com/davisssamuel/notis/wiki/Setting-Up-a-Proxy-Server)
+- Research
+  - Davis
+  - Katon
+  - Lees
+    - [BAND Clone](https://github.com/davisssamuel/notis/wiki/BAND-Clone)
+  - Lyall
 
 [FAQs](https://github.com/davisssamuel/notis/wiki/FAQs)
