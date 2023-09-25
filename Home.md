@@ -1,30 +1,3 @@
-[Home](https://github.com/davisssamuel/notis/wiki)
-
-[Docs](https://github.com/davisssamuel/notis/wiki/Docs)
-- Research
-  - Davis
-    - [Private Messaging Service](https://github.com/davisssamuel/notis/wiki/Davis:-Private-Messaging-Service)
-  - Katon
-    - [Interesting Info](https://github.com/davisssamuel/notis/wiki/Katon:-Interesting-Info)
-    - [Lightning Zaps Info](https://github.com/davisssamuel/notis/wiki/Katon:-Lightning-Info)
-    - [Relay Resources](https://github.com/davisssamuel/notis/wiki/Katon:-Relay-Resources)
-    - [General Information for All Project Ideas](https://github.com/davisssamuel/notis/wiki/Katon:-General-Information-for-All-Project-Ideas)
-  - Lees
-    - [BAND Clone](https://github.com/davisssamuel/notis/wiki/Lees:-BAND-Clone)
-  - Lyall
-    - [Bible Idea](https://github.com/davisssamuel/notis/wiki/Lyall:-Bible-Idea)
-    - [YikYak Clone](https://github.com/davisssamuel/notis/wiki/Lyall:-YikYak-Clone)
-    - [Relay Implementation](https://github.com/davisssamuel/notis/wiki/Relay-Implementation)
-    - [Relay Setup](https://github.com/davisssamuel/notis/wiki/Lyall:-Relay-Setup)
-    - [Rust](https://github.com/davisssamuel/notis/wiki/Lyall:-Rust)
-    - [References](https://github.com/davisssamuel/notis/wiki/Lyall:-References)
-
-[FAQs](https://github.com/davisssamuel/notis/wiki/FAQs)
-
-
-***
-
-
 # Getting Started
 If you do not already have a Nostr Key Pair, there are many options available for creating a key pair in order to use Notis. Any of the following methods will work, but we do recommend using our app's built-in key pair generator.
 
