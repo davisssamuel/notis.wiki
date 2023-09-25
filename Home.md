@@ -6,30 +6,30 @@ Notis is a cutting-edge private messenger that harnesses the power of the Nostr 
 
 ## Features
 
-### 📱 Contacts List
+### 📱 Contacts List 📱
 Easily manage your contacts within Notis. Add, organize, and stay connected with friends and colleagues effortlessly.
 
-### 💬 Group Chats
+### 💬 Group Chats 💬
 Create and join group chats with your favorite people. Discuss projects, plan events, or simply catch up with friends in a single conversation.
 
-### 💸 Secure Payments
+### 💸 Secure Payments 💸
 Send and receive payments securely through Notis. Split bills, pay your share of the rent, or settle debts with friends without leaving the app.
 
-### 📂 Multimedia Sharing
+### 📂 Multimedia Sharing 📂
 Share photos, videos, and audio messages seamlessly. Keep your conversations engaging with rich media support.
 
-### 🖌️ Customization
+### 🖌️ Customization 🖌️
 Personalize your Notis experience. Choose from various themes and customization options to make the app truly yours.
 
 ## Getting Started
 
 To start using Notis, follow these simple steps:
 
-1. **Create a Nostr Key pair**: Visit [this documentation](https://your-website.com/notis) for information on how to obtain keys
-2. **Visit our site and log in**: Visit [notis.com](http://163.11.236.128) and log in using your private key
-3. **Add Contacts**: Start by adding contacts to your list. You can also invite friends to join Notis.
-4. **Start Chatting**: Begin your private and secure conversations with friends and colleagues.
-5. **Explore Features**: Discover all the features Notis has to offer to enhance your messaging experience.
+- **_Create a Nostr Key pair_**: Visit [this documentation](https://your-website.com/notis) for information on how to obtain keys
+- **_Visit our site and log in_**: Visit [notis.com](http://163.11.236.128) and log in using your private key
+- **_Add Contacts_**: Start by adding contacts to your list. You can also invite friends to join Notis.
+- **_Start Chatting_**: Begin your private and secure conversations with friends and colleagues.
+- **_Explore Features_**: Discover all the features Notis has to offer to enhance your messaging experience.
 
 ## Documentation
 
