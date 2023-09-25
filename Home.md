@@ -91,6 +91,8 @@ which will output the following string to the console:
 This method works for all of the following key types:
 `nprofile`, `nevent`, `naddr`, `nrelay`, `nsec`, `npub`, `note`
 
+***
+
 ## Setting Up a Proxy Server
 
 ### Install nginx
@@ -262,6 +264,8 @@ http://[your ip]
 
 For example:
 [`http://163.11.236.128`](http://163.11.236.128)
+
+***
 
 ## Relay Implementation
 
