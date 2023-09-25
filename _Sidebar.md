@@ -19,6 +19,7 @@
   - Lyall
     - [Bible Idea](https://github.com/davisssamuel/notis/wiki/Lyall:-Bible-Idea)
     - [YikYak Clone](https://github.com/davisssamuel/notis/wiki/Lyall:-YikYak-Clone)
+    - [Relay}(https://github.com/davisssamuel/notis/wiki/Relay-Implementation)
     - [Relay Setup](https://github.com/davisssamuel/notis/wiki/Lyall:-Relay-Setup)
     - [Rust](https://github.com/davisssamuel/notis/wiki/Lyall:-Rust)
     - [References](https://github.com/davisssamuel/notis/wiki/Lyall:-References)
