@@ -13,7 +13,7 @@
 ##  Podman Installation
 1. sudo apt-get update
 2. sudo apt-get -y install podman
-# Podman Useful Commands
+## Podman Useful Commands
 1. podman ps --all
 2. podman start [container name]
 3. podman stop [container name]
