@@ -12,4 +12,4 @@ Install the [nos2x](https://chrome.google.com/webstore/detail/nos2x/kpgefcfmnafj
 
 Assuming you do not already have key pair, press the `generate`. If you do already have a key pair, paste your private key into the field to the left of `generate`. Click `save` to save the key pair into the extension. Congratulations! You now have a Nostr "account."
 
-NOTE: You do not have change anything in `preferred relays` unless you prefer to use a certain set of relays. We will not delve into this since it is not nescessary for getting started with Nostr.
+NOTE: You do not have to change anything in `preferred relays` unless you prefer to use a certain set of relays. We will not delve into this since it is not necessary to get started with Notis.
