@@ -1,6 +1,6 @@
 **[Getting Started](https://github.com/davisssamuel/notis/wiki#getting-started)**
 
-**[FAQs](https://github.com/davisssamuel/notis/wiki/FAQs)**
+**[FAQs](https://github.com/davisssamuel/notis/wiki#faqs)**
 
 **[Technical Notes](github.com/davisssamuel/notis/wiki#technical-notes)**
 - [Decoding Keys](https://github.com/davisssamuel/notis/wiki#decoding-keys)
