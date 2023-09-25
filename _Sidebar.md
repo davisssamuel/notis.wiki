@@ -17,5 +17,6 @@
   - Lyall
     - [Bible Idea](https://github.com/davisssamuel/notis/wiki/Bible-Idea)
     - [YikYak Clone](https://github.com/davisssamuel/notis/wiki/YikYak-Clone)
+    - [References](https://github.com/davisssamuel/notis/wiki/References)
 
 [FAQs](https://github.com/davisssamuel/notis/wiki/FAQs)
