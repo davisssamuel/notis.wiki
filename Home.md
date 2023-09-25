@@ -33,6 +33,6 @@ To start using Notis, follow these simple steps:
 
 ## Documentation
 
-For detailed information about Notis, including FAQs, troubleshooting guides, and developer resources, please refer to our [Documentation](https://github.com/your-organization/notis/wiki).
+For detailed information about Notis, including FAQs, troubleshooting guides, and developer resources, please refer to our [Documentation](https://github.com/davisssamuel/notis/wiki/Docs).
 
 Join the Notis community and experience the future of private messaging today!
