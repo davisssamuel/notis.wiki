@@ -13,6 +13,7 @@
     - [Private Messaging Service](https://github.com/davisssamuel/notis/wiki/Davis:-Private-Messaging-Service)
   - Katon
     - [Interesting Info](https://github.com/davisssamuel/notis/wiki/Katon:-Interesting-Info)
+    - [Lightning Zaps Info](https://github.com/davisssamuel/notis/wiki/Katon:-Lightning-Info)
   - Lees
     - [BAND Clone](https://github.com/davisssamuel/notis/wiki/Lees:-BAND-Clone)
   - Lyall
