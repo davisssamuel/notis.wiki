@@ -10,16 +10,16 @@
   - [Setting Up a Proxy Server](https://github.com/davisssamuel/notis/wiki/Setting-Up-a-Proxy-Server)
 - _Research_
   - Davis
-    - [Private Messaging Service](https://github.com/davisssamuel/notis/wiki/Private-Messaging-Service)
+    - [Private Messaging Service](https://github.com/davisssamuel/notis/wiki/Davis:-Private-Messaging-Service)
   - Katon
     - [Interesting Info](https://github.com/davisssamuel/notis/wiki/Katon:-Interesting-Info)
   - Lees
-    - [BAND Clone](https://github.com/davisssamuel/notis/wiki/BAND-Clone)
+    - [BAND Clone](https://github.com/davisssamuel/notis/wiki/Lees:-BAND-Clone)
   - Lyall
-    - [Bible Idea](https://github.com/davisssamuel/notis/wiki/Bible-Idea)
-    - [YikYak Clone](https://github.com/davisssamuel/notis/wiki/YikYak-Clone)
-    - [Relay Setup](https://github.com/davisssamuel/notis/wiki/Relay-Setup)
-    - [Rust](https://github.com/davisssamuel/notis/wiki/Rust)
-    - [References](https://github.com/davisssamuel/notis/wiki/References)
+    - [Bible Idea](https://github.com/davisssamuel/notis/wiki/Lyall:-Bible-Idea)
+    - [YikYak Clone](https://github.com/davisssamuel/notis/wiki/Lyall:-YikYak-Clone)
+    - [Relay Setup](https://github.com/davisssamuel/notis/wiki/Lyall:-Relay-Setup)
+    - [Rust](https://github.com/davisssamuel/notis/wiki/Lyall:-Rust)
+    - [References](https://github.com/davisssamuel/notis/wiki/Lyall:-References)
 
 [FAQs](https://github.com/davisssamuel/notis/wiki/FAQs)
