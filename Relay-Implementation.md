@@ -6,10 +6,10 @@
 4. mkdir data (create a data folder to store the .db file for the events received by the relay)
 5. podman unshare chown 100:100 data (allows for the podman mount command to be used to store database information)
 6. podman run -it --rm -p 7000:8080 \ (Runs the podman and changes the port from 8080 to 7000)
-  --user=100:100 \ (userId mapping)
-  -v $(pwd)/data:/usr/src/app/db:Z \ (Making database file)
-  -v $(pwd)/config.toml:/usr/src/app/config.toml:ro,Z \ (Making config file)
-  --name nostr-relay nostr-rs-relay:latest (Setting a relay name)
+7.  --user=100:100 \ (userId mapping)
+8.  -v $(pwd)/data:/usr/src/app/db:Z \ (Making database file)
+9.  -v $(pwd)/config.toml:/usr/src/app/config.toml:ro,Z \ (Making config file)
+10.  --name nostr-relay nostr-rs-relay:latest (Setting a relay name)
 ##  Podman Installation
 1. sudo apt-get update
 2. sudo apt-get -y install podman
@@ -24,7 +24,7 @@
 3. go --version
 ## NOSCL Installation
 **USED TO TEST THE RELAY**
-go install github.com/fiatjaf/noscl@latest
+1. go install github.com/fiatjaf/noscl@latest
 ## Noscl Usage
 1. cd go/bin
 2. ./noscl relay add ws://localhost:7000 (adds the local host relay)
