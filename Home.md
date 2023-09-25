@@ -2,7 +2,6 @@
 
 [Docs](https://github.com/davisssamuel/notis/wiki/Docs)
 - Technical Notes
-  - [Setting Up a Proxy Server](https://github.com/davisssamuel/notis/wiki/Setting-Up-a-Proxy-Server)
   - [Relay Implementation](https://github.com/davisssamuel/notis/wiki/Relay-Implementation)
 - Research
   - Davis
@@ -195,7 +194,7 @@ NOTE: If you notice the webserver seems outdated, like you are making changes an
 sudo systemctl restart notis
 ```
 
-# Use systemctl to set up a nginx proxy server
+### Use systemctl to set up a nginx proxy server
 
 Assuming nginx is installed, create and edit the following .conf file:
 
@@ -255,7 +254,7 @@ The output should be something like:
      CGroup: /system.slice/nginx.service
 ```
 
-## Visit the server on your browser
+### Visit the server on your browser
 Fint the ip address of your machine and visit:
 ```
 http://[your ip]
