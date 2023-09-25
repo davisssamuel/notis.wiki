@@ -3,12 +3,12 @@
 [Home](https://github.com/davisssamuel/notis/wiki)
 
 [Docs](https://github.com/davisssamuel/notis/wiki/Docs)
-- _Getting Started_
+- Getting Started
   - [Creating a Key Pair](https://github.com/davisssamuel/notis/wiki/Creating-a-Key-Pair)
-- _Technical Notes_
+- Technical Notes
   - [Decoding Keys](https://github.com/davisssamuel/notis/wiki/Decoding-Keys)
   - [Setting Up a Proxy Server](https://github.com/davisssamuel/notis/wiki/Setting-Up-a-Proxy-Server)
-- _Research_
+- Research
   - Davis
     - [Private Messaging Service](https://github.com/davisssamuel/notis/wiki/Davis:-Private-Messaging-Service)
   - Katon
