@@ -19,7 +19,7 @@ Install the [nos2x](https://chrome.google.com/webstore/detail/nos2x/kpgefcfmnafj
 
 [nos2x](https://chrome.google.com/webstore/detail/nos2x/kpgefcfmnafjgpblomihpgmejjdanjjp) can be installed like any other Chrome extension. You will need to visit nos2x's options page in order to configure a key pair. This may vary based on browsers, but generally, right-click on the extension icon and click `options`. This will take you to this page: 
 
-<img src="[/images/options-page.png](https://github.com/davisssamuel/notis/blob/main/images/options-page.png)" alt="Options Page" width="500"/>
+<img src="https://github.com/davisssamuel/notis/blob/main/images/options-page.png" alt="Options Page" width="500"/>
 
 Assuming you do not already have key pair, press the `generate`. If you do already have a key pair, paste your private key into the field to the left of `generate`. Click `save` to save the key pair into the extension. Congratulations! You now have a Nostr "account."
 
