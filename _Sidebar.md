@@ -16,5 +16,6 @@
     - [BAND Clone](https://github.com/davisssamuel/notis/wiki/BAND-Clone)
   - Lyall
     - [Bible Idea](https://github.com/davisssamuel/notis/wiki/Bible-Idea)
+    - [YikYak Clone](https://github.com/davisssamuel/notis/wiki/YikYak-Clone)
 
 [FAQs](https://github.com/davisssamuel/notis/wiki/FAQs)
