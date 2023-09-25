@@ -5,7 +5,7 @@ If you do not already have a Nostr Key Pair, there are many options available fo
 
 ## 1. Using Notis to Generate a New Key Pair
 
-TODO: implement it and document it
+TODO: implement and document Notis key pair generator
 
 General Idea:
 - At login, the user has the option to paste a private key, or generate a new key pair
@@ -25,6 +25,9 @@ Assuming you do not already have key pair, press the `generate`. If you do alrea
 
 NOTE: You do not have change anything in `preferred relays` unless you prefer to use a certain set of relays. We will not delve into this since it is not nescessary for getting started with Nostr.
 
+# FAQs
+
+TODO: document FAQs
 
 # Technical Notes
 
