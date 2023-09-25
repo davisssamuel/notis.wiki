@@ -1,33 +1,28 @@
-## About
+[Home](https://github.com/davisssamuel/notis/wiki)
 
-Notis is a cutting-edge private messenger that harnesses the power of the Nostr protocol to provide you with secure and efficient communication. Whether you're chatting with friends, colleagues, or family, Notis ensures your conversations stay private and protected.
+[Docs](https://github.com/davisssamuel/notis/wiki/Docs)
+- Getting Started
+  - [Creating a Key Pair](https://github.com/davisssamuel/notis/wiki/Creating-a-Key-Pair)
+- Technical Notes
+  - [Decoding Keys](https://github.com/davisssamuel/notis/wiki/Decoding-Keys)
+  - [Setting Up a Proxy Server](https://github.com/davisssamuel/notis/wiki/Setting-Up-a-Proxy-Server)
+  - [Relay Implementation](https://github.com/davisssamuel/notis/wiki/Relay-Implementation)
+- Research
+  - Davis
+    - [Private Messaging Service](https://github.com/davisssamuel/notis/wiki/Davis:-Private-Messaging-Service)
+  - Katon
+    - [Interesting Info](https://github.com/davisssamuel/notis/wiki/Katon:-Interesting-Info)
+    - [Lightning Zaps Info](https://github.com/davisssamuel/notis/wiki/Katon:-Lightning-Info)
+    - [Relay Resources](https://github.com/davisssamuel/notis/wiki/Katon:-Relay-Resources)
+    - [General Information for All Project Ideas](https://github.com/davisssamuel/notis/wiki/Katon:-General-Information-for-All-Project-Ideas)
+  - Lees
+    - [BAND Clone](https://github.com/davisssamuel/notis/wiki/Lees:-BAND-Clone)
+  - Lyall
+    - [Bible Idea](https://github.com/davisssamuel/notis/wiki/Lyall:-Bible-Idea)
+    - [YikYak Clone](https://github.com/davisssamuel/notis/wiki/Lyall:-YikYak-Clone)
+    - [Relay Implementation](https://github.com/davisssamuel/notis/wiki/Relay-Implementation)
+    - [Relay Setup](https://github.com/davisssamuel/notis/wiki/Lyall:-Relay-Setup)
+    - [Rust](https://github.com/davisssamuel/notis/wiki/Lyall:-Rust)
+    - [References](https://github.com/davisssamuel/notis/wiki/Lyall:-References)
 
-## Features
-
-### 📱 Contacts List
-Easily manage your contacts within Notis. Add, organize, and stay connected with friends and colleagues effortlessly.
-
-### 💬 Group Chats
-Create and join group chats with your favorite people. Discuss projects, plan events, or simply catch up with friends in a single conversation.
-
-### 📂 Multimedia Sharing
-Share photos, videos, and audio messages seamlessly. Keep your conversations engaging with rich media support.
-
-### 💸 Secure Payments
-Send and receive payments securely through Notis. Split bills, pay your share of the rent, or settle debts with friends without leaving the app.
-
-### 🖌️ Customization
-Personalize your Notis experience. Choose from various themes and customization options to make the app truly yours.
-
-## Getting Started
-
-To get started using Notis, follow these steps:
-
-- [Create a Nostr Key pair](https://github.com/davisssamuel/notis/wiki/Creating-a-Key-Pair)
-- Login to [Notis](http://163.11.236.128) with your private key
-- Start Chatting
-- Invite your friends to join Notis!
-
-## Documentation
-
-For detailed information about Notis, including FAQs, troubleshooting guides, and developer resources, please refer to the Notis [docs](https://github.com/davisssamuel/notis/wiki/Docs).
+[FAQs](https://github.com/davisssamuel/notis/wiki/FAQs)
