@@ -2,6 +2,6 @@
 
 [Home](https://github.com/davisssamuel/notis/wiki)
 
-[Docs]()
+[Docs](https://github.com/davisssamuel/notis/wiki/Docs)
 
-[FAQs]()
+[FAQs](https://github.com/davisssamuel/notis/wiki/FAQs)
