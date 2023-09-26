@@ -233,7 +233,7 @@ For example:
 
 ***
 
-## Relay Implementation
+# Relay Implementation
 First clone the nostr-rs-relay onto the vm using:  
 ```
 git clone -q https://git.sr.ht/\~gheartsfield/nostr-rs-relay
@@ -259,7 +259,7 @@ nostr-rs-relay:latest
 ``` 
 Now, the docker should be setup and running properly. 
 
-### DOCKER USEFUL COMMANDS
+## DOCKER USEFUL COMMANDS
 check running containers: 
 ```
 sudo docker ps
@@ -285,18 +285,18 @@ remove a container (the container must not be in use):
 sudo docker rm [container id]
 ```  
 
-### GO installation
+## GO installation
 GO is needed for NOSCL. To install simply run: 
 ```  
 sudo apt install golang -y
 ```  
 
-### NOSCL Installation
+## NOSCL Installation
 NOSCL is a command-line NOSTR client that will allow for the relay to be tested easily. To install simply run:
 ```  
 go install github.com/fiatjaf/noscl@latest
 ```  
-### NOSCL Usage
+## NOSCL Usage
 First, navigate to your go folder and then go into the bin folder. This can be done by: 
 ```
 cd go/bin
@@ -318,13 +318,13 @@ Everything is now set up so a simple message can be published by running the fol
 ./noscl publish "hello world"
 ``` 
 
-### SqLite Installation
+## SqLite Installation
 The nostr-rs-relay uses sqlite3 to store events. To install sqlite3 run:
 ```  
 sudo apt install sqlite3
 ```  
 
-### Querying the nostr-rs-relay database
+## Querying the nostr-rs-relay database
 To query the database, go to the directory where the .db output file is located. Then to see everything in the event table run: 
 ```  
 sqlite3 nostr.db 'SELECT * FROM event'
