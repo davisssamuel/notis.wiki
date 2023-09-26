@@ -235,7 +235,7 @@ For example:
 
 ## Relay Implementation
 ## DOCKER RUN COMMAND
-sudo docker run -it -p 7000:8080 --mount src=$(pwd)/config.toml,target=/usr/src/app/data,type=bind --mount src=$(pwd)/data,target=/usr/src/app/db,type=bind nostr-rs-relay:latest
+sudo docker run -it -p 7000:8080 --mount src=$(pwd)/config.toml,target=/usr/src/app/config.toml,type=bind --mount src=$(pwd)/data,target=/usr/src/app/db,type=bind nostr-rs-relay:latest
 
 ### Installation + Podman Setup
 1. `git clone -q https://git.sr.ht/\~gheartsfield/nostr-rs-relay` (clone relay into our vm)
