@@ -284,7 +284,7 @@ remove a container (the container must not be in use):
 ```
 sudo docker rm [container id]
 ```  
-
+# Testing the Relay
 ## GO installation
 GO is needed for NOSCL. To install simply run: 
 ```  
@@ -318,13 +318,13 @@ Everything is now set up so a simple message can be published by running the fol
 ./noscl publish "hello world"
 ``` 
 
-## SqLite Installation
+## SQLITE Installation
 The nostr-rs-relay uses sqlite3 to store events. To install sqlite3 run:
 ```  
 sudo apt install sqlite3
 ```  
 
-## Querying the nostr-rs-relay database
+## Querying the nostr-rs-relay Database
 To query the database, go to the directory where the .db output file is located. Then to see everything in the event table run: 
 ```  
 sqlite3 nostr.db 'SELECT * FROM event'
