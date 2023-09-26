@@ -235,13 +235,13 @@ For example:
 
 ## Relay Implementation
 First clone the nostr-rs-relay onto the vm using:  
-`git clone -q https://git.sr.ht/\~gheartsfield/nostr-rs-relay` 
+```git clone -q https://git.sr.ht/\~gheartsfield/nostr-rs-relay``` 
 Next change to the directory where the nostr-rs-relay was installed to by:  
-`cd nostr-rs-relay`
+```cd nostr-rs-relay```
 Now, we need to set up a container using the DOCKERFILE which can be done using: 
-`docker build -t nostr-rs-relay .` 
+```docker build -t nostr-rs-relay .```
 That should have created a container for the relay so now the container has to be setup and configured. The nostr-rs-relay uses a sqlite database so a directory for this will need to be created. For example: 
-`mkdir data` 
+```mkdir data```
 Once that is done the relay can be run and configured using the following command(s): 
 ```
 sudo docker run -it -p 7000:8080 \ 
@@ -252,12 +252,12 @@ nostr-rs-relay:latest
 Now, the docker should be setup and running properly. 
 
 ## DOCKER USEFUL COMMANDS
-* `sudo docker ps` can be used to check running containers 
-* `sudo docker ps -a` can be used to check all available containers 
-* `sudo docker logs [container id]` can be used to check the logs of a container 
-* `sudo docker stop [container id]` can be used to stop a container 
-* `sudo docker start [container id]` can be used to start a container 
-* `sudo docker rm [container id]` can be used to remove a container (the container must not be in use) 
+* ```sudo docker ps``` can be used to check running containers 
+* ```sudo docker ps -a``` can be used to check all available containers 
+* ```sudo docker logs [container id]``` can be used to check the logs of a container 
+* ```sudo docker stop [container id]``` can be used to stop a container 
+* ```sudo docker start [container id]``` can be used to start a container 
+* ```sudo docker rm [container id]``` can be used to remove a container (the container must not be in use) 
 
 ### GO installation
 1. `sudo apt update -y`
