@@ -259,60 +259,76 @@ nostr-rs-relay:latest
 ``` 
 Now, the docker should be setup and running properly. 
 
-## DOCKER USEFUL COMMANDS
-check running containers 
+### DOCKER USEFUL COMMANDS
+check running containers: 
 ```
 sudo docker ps
 ``` 
-check all available containers 
+check all available containers: 
  ```
 sudo docker ps -a
 ```
-check the logs of a container 
+check the logs of a container: 
 ```
 sudo docker logs [container id]
 ``` 
-stop a container 
+stop a container: 
 ```
 sudo docker stop [container id]
 ``` 
-start a container 
+start a container: 
 ```
 sudo docker start [container id]
 ```
-remove a container (the container must not be in use)
+remove a container (the container must not be in use): 
 ```
 sudo docker rm [container id]
 ```  
 
 ### GO installation
-1. `sudo apt update -y`
-2. `sudo apt install golang -y`
-3. `go --version`
+GO is needed for NOSCL. To install simply run: 
+```  
+sudo apt install golang -y
+```  
 
 ### NOSCL Installation
-**USED TO TEST THE RELAY**
-1. `go install github.com/fiatjaf/noscl@latest
-
-### Noscl Usage
-1. `cd go/bin`
-2. `./noscl relay add ws://localhost:7000` (adds the local host relay)
-3. `./noscl key-gen` (generates a hex key to send messages)
-4 `./noscl setprivate <hex private key>`
-5. `./noscl publish "hello world"` (publishes messages to whatever relays have been added using the previous command)
+NOSCL is a command-line NOSTR client that will allow for the relay to be tested easily. To install simply run:
+```  
+go install github.com/fiatjaf/noscl@latest
+```  
+### NOSCL Usage
+First, navigate to your go folder and then go into the bin folder. This can be done by: 
+```
+cd go/bin
+```
+Now, a relay has to be added to the NOSCL application. The example below adds a local host relay running on port 7000:
+```  
+./noscl relay add ws://localhost:7000
+```  
+Next, a private key needs to be generated to allow for messages to be sent to relays. This can be done by:
+```  
+./noscl key-gen
+``` 
+Now, that a private key has been generated it needs to be set as the usable NOSCL private key:
+```   
+./noscl setprivate <hex private key>
+```  
+Everything is now set up so a simple message can be published by running the following command:
+```  
+./noscl publish "hello world"
+``` 
 
 ### SqLite Installation
-1. `sudo apt update`
-2. `sudo apt install sqlite3`
-3. `sqlite3 --version`
+The nostr-rs-relay uses sqlite3 to store events. To install sqlite3 run:
+```  
+sudo apt install sqlite3
+```  
 
-### SqLite Useful Commands
-**These commands apply to the data.db file that logs events on the relay which is located at nostr-rs-relay/data**
-1. `sqlite3 nostr.db`
-2. `.help`
-3. `.tables` (check tables of a certain database)
-4. `.databases` (check the number of databases)
-5. `sqlite3 nostr.db 'SELECT * FROM event'` (shows all the information located in the event table for the nostr.database)
+### Querying the nostr-rs-relay database
+To query the database, go to the directory where the .db output file is located. Then to see everything in the event table run: 
+```  
+sqlite3 nostr.db 'SELECT * FROM event'
+``` 
 
 ***
 
