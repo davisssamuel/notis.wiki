@@ -234,30 +234,28 @@ For example:
 ***
 
 ## Relay Implementation
-## DOCKER RUN COMMAND
-sudo docker run -it -p 7000:8080 --mount src=$(pwd)/config.toml,target=/usr/src/app/config.toml,type=bind --mount src=$(pwd)/data,target=/usr/src/app/db,type=bind nostr-rs-relay:latest
+First clone the nostr-rs-relay onto the vm using:  
+`git clone -q https://git.sr.ht/\~gheartsfield/nostr-rs-relay` 
+Next change to the directory where the nostr-rs-relay was installed to by:  
+`cd nostr-rs-relay`
+Now, we need to set up a container using the DOCKERFILE which can be done using: 
+'docker build -t nostr-rs-relay .' 
+That should have created a container for the relay so now the container has to be setup and configured. The nostr-rs-relay uses a sqlite database so a directory for this will need to be created. For example: 
+'mkdir data' 
+Once that is done the relay can be run and configured using the following command(s): 
+'sudo docker run -it -p 7000:8080 \ 
+--mount src=$(pwd)/config.toml,target=/usr/src/app/config.toml,type=bind \ 
+--mount src=$(pwd)/data,target=/usr/src/app/db,type=bind \ 
+nostr-rs-relay:latest' 
+Now, the docker should be setup and running properly. 
 
-### Installation + Podman Setup
-1. `git clone -q https://git.sr.ht/\~gheartsfield/nostr-rs-relay` (clone relay into our vm)
-2. `cd nostr-rs-relay`
-3. `podman build -t nostr-rs-relay .` (sets up a container using the DOCKERFILE)
-4. `mkdir data` (create a data folder to store the .db file for the events received by the relay)
-5. `podman unshare chown 100:100 data` (allows for the podman mount command to be used to store database information)
-6. `podman run -it --rm -p 7000:8080 \` (runs the podman and changes the port from 8080 to 7000)
-7.  `--user=100:100 \` (userId mapping)
-8.  `-v $(pwd)/data:/usr/src/app/db:Z \` (making database file)
-9.  `-v $(pwd)/config.toml:/usr/src/app/config.toml:ro,Z \` (making config file)
-10.  `--name nostr-relay nostr-rs-relay:latest` (setting a relay name)
-
-###  Podman Installation
-1. `sudo apt-get update`
-2. `sudo apt-get -y install podman`
-
-### Podman Useful Commands
-1. `podman ps --all`
-2. `podman start <container name>`
-3. `podman stop <container name>`
-4. `podman rm <container name>`
+## DOCKER USEFUL COMMANDS
+'sudo docker ps' can be used to check running containers 
+'sudo docker ps -a' can be used to check all available containers 
+'sudo docker logs [container id]' can be used to check the logs of a container 
+'sudo docker stop [container id]' can be used to stop a container 
+'sudo docker start [container id]' can be used to start a container 
+'sudo docker rm [container id]' can be used to remove a container (the container must not be in use) 
 
 ### GO installation
 1. `sudo apt update -y`
