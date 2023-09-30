@@ -13,7 +13,7 @@
 
 &nbsp; &nbsp; [2.5 - Non-Goals](#25---non-goals)
 
-&nbsp; &nbsp; [2.6 - Outstanding Issues](#26---outstanding-issues)
+&nbsp; &nbsp; [TODO: 2.6 - Outstanding Issues](#26---outstanding-issues)
 
 &nbsp; &nbsp; [2.7 - Alternative Designs](#27---alternative-designs)
 
@@ -25,11 +25,11 @@
 
 &nbsp; &nbsp; [4.2 - Relay](#42---relay)
 
-&nbsp; &nbsp; [4.3 - React](#43---react)
+&nbsp; &nbsp; [TODO: 4.3 - React](#43---react)
 
-[5 - Data Design](#5---data-design)
+[TODO: 5 - Data Design](#5---data-design)
 
-[6 - API](#6---api)
+[TODO: 6 - API](#6---api)
 
 [8 - Technical Design](#8---technical-design)
 
