@@ -1,5 +1,3 @@
-## Liked
-
 ### Profile Customization:
 * User decides they are tired of having to share their public key with everyone, and wants to share a name instead. They can go to profile settings and set one.
 * User decides they want people who look them up to see a profile picture. They can go to profile settings and change their profile picture
