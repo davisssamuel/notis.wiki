@@ -34,4 +34,4 @@
 - [References](https://github.com/davisssamuel/notis/wiki/Lyall:-References)
 
 [System Architecture Design](https://github.com/davisssamuel/notis/wiki/System-Architecture-Design)
-[](https://github.com/davisssamuel/notis/wiki/Features)
+[Features](https://github.com/davisssamuel/notis/wiki/Features)
