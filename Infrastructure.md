@@ -1,5 +1,2 @@
-# Infrastructure
-
-This section involves any prior application setup that requires explanation, such as CI/CD, secrets management, localization, etc.
-
-It is primarily to help developers understand the proper setup and deployment of the application.
+# Development
+Details on the development process, version control, and how changes are integrated into the project.
