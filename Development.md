@@ -4,9 +4,7 @@ This section outlines the development process. It includes guidelines on how to 
 
 # Decoding Keys
 
-Ensure [nostr-tools](https://github.com/nbd-wtf/nostr-tools/tree/master) is installed before proceeding with any of the code examples from these notes.
-To install, run
-```bun -g install nostr-tools```
+Ensure [nostr-tools](https://github.com/nbd-wtf/nostr-tools/tree/master) is installed before proceeding with any of the code examples from these notes. Install using `bun -g install nostr-tools`
 
 ## Decoding Keys using [nostr-tools/nip19](https://github.com/nbd-wtf/nostr-tools/blob/master/nip19.ts)
 In order to actually use the Nostr protocol to publish and sign notes, keys must be formatted properly. The Bech32 encoding that [NIP-19](https://github.com/nostr-protocol/nips/blob/master/19.md) outlines is not the proper formatting to be used in relays. Relays require the hex string of keys. 
