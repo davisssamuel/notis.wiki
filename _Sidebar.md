@@ -1,7 +1,7 @@
 [Getting Started](https://github.com/davisssamuel/notis/wiki#getting-started)
 
-Usage
+[Usage](https://github.com/davisssamuel/notis/wiki/Usage)
 
-Architecture
+[Architecture](https://github.com/davisssamuel/notis/wiki/Architecture)
 
-Development
+[Development](https://github.com/davisssamuel/notis/wiki/Development)
