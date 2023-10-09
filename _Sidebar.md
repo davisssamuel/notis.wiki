@@ -5,8 +5,6 @@
 - [Setting Up a Proxy Server](https://github.com/davisssamuel/notis/wiki#setting-up-a-proxy-server)
 - [Relay Implementation](https://github.com/davisssamuel/notis/wiki#relay-implementation)
 
-**[Research](https://github.com/davisssamuel/notis/wiki#research)**
-
 <Davis>
 
 - [Private Messaging Service](https://github.com/davisssamuel/notis/wiki/Davis:-Private-Messaging-Service)
