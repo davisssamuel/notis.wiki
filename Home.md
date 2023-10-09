@@ -1,3 +1,8 @@
+<!--
+This section serves as an entry point for new users. It should provide a quick overview of the app's goals, instructions on how to install and set up the app, and a quick start guide to help users get up and running.
+-->
+
+
 Welcome to the Notis Docs, your go-to resource for comprehensive documentation on the application. Whether you're a new user or a seasoned expert, you'll find valuable information and guides here to help you make the most of the application. Let the side panel navigation be your guide when looking for specific documentation.
 
 # Getting Started
