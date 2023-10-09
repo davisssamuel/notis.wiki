@@ -245,7 +245,7 @@ nostr-rs-relay:latest
 ``` 
 Now, the docker should be setup and running properly. 
 
-## DOCKER USEFUL COMMANDS
+## Useful Docker Commands
 check running containers: 
 ```
 sudo docker ps
