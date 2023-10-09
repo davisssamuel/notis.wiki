@@ -2,10 +2,14 @@
 This section serves as an entry point for new users. It should provide a quick overview of the app's goals, instructions on how to install and set up the app, and a quick start guide to help users get up and running.
 -->
 
-
 Welcome to the Notis Docs, your go-to resource for comprehensive documentation on the application. Whether you're a new user or a seasoned expert, you'll find valuable information and guides here to help you make the most of the application. Let the side panel navigation be your guide when looking for specific documentation.
 
+# About
+
+Notis is a cutting-edge private messenger that harnesses the power of the Nostr protocol to provide you with secure and efficient communication. Whether you're chatting with friends, colleagues, or family, Notis ensures your conversations stay private and protected.
+
 # Getting Started
+
 If you do not already have a Nostr Key Pair, there are many options available for creating a key pair in order to use Notis. Any of the following methods will work, but we do recommend using our app's built-in key pair generator.
 
 ## Using Notis to Generate a New Key Pair
