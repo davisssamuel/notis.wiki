@@ -7,7 +7,6 @@ This section is dedicated to explaining how to use the app. It can include infor
 - Common Use Cases: Practical examples of how the project can be applied in real-world scenarios.
 -->
 
-
 # Features
 
 **Login Dialog**
@@ -48,6 +47,7 @@ This section is dedicated to explaining how to use the app. It can include infor
 - Users can see the active status of contacts.
 -->
 
+___
 # Setting Up a Proxy Server
 
 Install nginx using `sudo apt install nginx`
@@ -217,6 +217,7 @@ http://[your ip]
 For example:
 [`http://163.11.236.128`](http://163.11.236.128)
 
+___
 # Relay Implementation
 
 First clone the nostr-rs-relay onto the vm using:  
@@ -269,7 +270,8 @@ remove a container (the container must not be in use):
 ```
 sudo docker rm [container id]
 ```  
-# Testing the Relay
+
+# Relay Testing
 
 ## GO installation
 GO is needed for NOSCL. To install simply run: 
