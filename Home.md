@@ -1,3 +1,9 @@
+<!-- toc -->
+
+- [Getting Started](#section-1)
+- [Section 2](#section-2)
+- [Section 3](#section-3)
+
 Welcome to the Notis Docs, your go-to resource for comprehensive documentation on the application. Whether you're a new user or a seasoned expert, you'll find valuable information and guides here to help you make the most of the application. Let the side panel navigation be your guide when looking for specific documentation.
 
 # Getting Started
