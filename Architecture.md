@@ -1,3 +1,5 @@
+This section delves into the underlying structure and design of the project. It provides a high-level overview of the system architecture, key components, and any design patterns employed. This information is crucial for users who want a deeper understanding of how the project works.
+
 ## 1 - Product Description
 This document provides an in-depth exploration of Nostr, a robust decentralized private messenger designed to offer users quick and easy communication, seamless file sharing, and even the ability to send cash to individual friends. Nostr also supports group chats, enabling multiple friends to engage in discussions within a single chat space. The application boasts an intuitive interface that facilitates effortless navigation between key sections, including a contact list, app settings, transaction history, and more.
 
