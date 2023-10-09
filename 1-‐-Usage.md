@@ -275,11 +275,7 @@ sudo docker rm [container id]
 
 ## NOSCL Installation
 
-NOSCL is a command-line NOSTR client that will allow for the relay to be tested easily.
-
-GO is necessary to use NOSCL. Install GO using `sudo apt install golang -y`
-
-Now, install NOSCL using `go install github.com/fiatjaf/noscl@latest`
+NOSCL is a command-line NOSTR client that will allow for the relay to be tested easily. GO is necessary to use NOSCL. Install GO using `sudo apt install golang -y`. Now install NOSCL using `go install github.com/fiatjaf/noscl@latest`
 
 ## NOSCL Usage
 First, navigate to your GO binary folder using `cd go/bin`
