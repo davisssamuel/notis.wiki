@@ -1,3 +1,6 @@
+# Navigation
+___
+
 ## [💡 Getting Started](https://github.com/davisssamuel/notis/wiki#getting-started)
 
 ## [⚙️ Usage](https://github.com/davisssamuel/notis/wiki/Usage)
