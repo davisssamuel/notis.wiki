@@ -1,7 +1,5 @@
 **[Getting Started](https://github.com/davisssamuel/notis/wiki#getting-started)**
 
-**[FAQs](https://github.com/davisssamuel/notis/wiki#faqs)**
-
 **[Technical Notes](https://github.com/davisssamuel/notis/wiki#technical-notes)**
 - [Decoding Keys](https://github.com/davisssamuel/notis/wiki#decoding-keys)
 - [Setting Up a Proxy Server](https://github.com/davisssamuel/notis/wiki#setting-up-a-proxy-server)
