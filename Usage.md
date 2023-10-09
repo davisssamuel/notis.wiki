@@ -63,9 +63,7 @@ This section is dedicated to explaining how to use the app. It can include infor
 # Setting Up a Proxy Server
 
 ## Install nginx
-Firstly you must ensure nginx is installed. Run this command to do so
-
-```sudo apt install nginx```
+Firstly you must ensure nginx is installed. Run `sudo apt install nginx`
 
 ## Use systemctl to run the bun react project
 In order for a proxy server to effectively work, there must always be an instance of your Bun app running in the background. This can be done using .service files and systemctl on Ubuntu 22.
