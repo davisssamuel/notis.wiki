@@ -163,7 +163,7 @@ NOTE: If you notice the webserver seems outdated, like you are making changes an
 sudo systemctl restart notis
 ```
 
-# Use systemctl to set up a nginx proxy server
+## Use systemctl to set up a nginx proxy server
 
 Assuming nginx is installed, create and edit the following .conf file:
 
