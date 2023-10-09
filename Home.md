@@ -1,5 +1,4 @@
 <!-- toc -->
-
 - [Getting Started](#section-1)
 - [Section 2](#section-2)
 - [Section 3](#section-3)
