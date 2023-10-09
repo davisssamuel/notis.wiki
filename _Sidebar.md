@@ -1,7 +1,9 @@
-[💡 Getting Started](https://github.com/davisssamuel/notis/wiki#getting-started)
+# Navigation
 
-[⚙️ Usage](https://github.com/davisssamuel/notis/wiki/Usage)
+### [💡 Getting Started](https://github.com/davisssamuel/notis/wiki#getting-started)
 
-[🧱 Architecture](https://github.com/davisssamuel/notis/wiki/Architecture)
+### [⚙️ Usage](https://github.com/davisssamuel/notis/wiki/Usage)
 
-[💻 Development](https://github.com/davisssamuel/notis/wiki/Development)
+### [🧱 Architecture](https://github.com/davisssamuel/notis/wiki/Architecture)
+
+### [💻 Development](https://github.com/davisssamuel/notis/wiki/Development)
