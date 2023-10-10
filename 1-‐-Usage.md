@@ -48,7 +48,7 @@ This section is dedicated to explaining how to use the app. It can include infor
 -->
 
 ___
-# Setting Up a Proxy Server
+# Proxy Server Setup
 
 Install nginx using `sudo apt install nginx`
 
