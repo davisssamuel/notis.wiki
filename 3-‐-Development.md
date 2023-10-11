@@ -5,7 +5,7 @@ This section outlines the development process. It includes guidelines on how to 
 Install [nostr-tools](https://github.com/nbd-wtf/nostr-tools/tree/master) using:
 
 ```
-bun -g install nostr-tools`
+bun -g install nostr-tools
 ```
 
 ## Decoding Keys using [nostr-tools/nip19](https://github.com/nbd-wtf/nostr-tools/blob/master/nip19.ts)
