@@ -37,7 +37,7 @@ let keyObj = nip19.decode(bechKey);
 console.log(keyObj.data)
 ```
 
-If the code was successful, it should output: `80360bdf97003c107eca7dbea9ba8a7cd7eb965f1e9ad0abc49ec2ce117e6d78
+If the code was successful, it should output: `80360bdf97003c107eca7dbea9ba8a7cd7eb965f1e9ad0abc49ec2ce117e6d78`
 
 This method works for all of the following key types:
 `nprofile`, `nevent`, `naddr`, `nrelay`, `nsec`, `npub`, `note`
