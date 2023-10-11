@@ -249,7 +249,7 @@ sudo docker run -it -p 7000:8080 \
 nostr-rs-relay:latest
 ``` 
 
-Now, the docker should be setup and running properly. 
+Docker should be setup and running properly. 
 
 ## Useful Docker Commands
 
