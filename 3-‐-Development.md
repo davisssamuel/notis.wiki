@@ -1,7 +1,5 @@
 This section outlines the development process. It includes guidelines on how to contribute, the code of conduct, information on reporting issues, and details about the overall development workflow including testing and debugging. This section helps ensure a smooth collaboration process among contributors.
 
-<!-- Details on the development process, version control, and how changes are integrated into the project. -->
-
 # Decoding Keys
 
 Ensure [nostr-tools](https://github.com/nbd-wtf/nostr-tools/tree/master) is installed before proceeding with any of the code examples from these notes. Install using `bun -g install nostr-tools`
@@ -35,3 +33,284 @@ which will output the following string to the console:
 
 This method works for all of the following key types:
 `nprofile`, `nevent`, `naddr`, `nrelay`, `nsec`, `npub`, `note`
+
+___
+# Setting up the Proxy Server
+
+Install NGINX using:
+
+```
+sudo apt install nginx
+```
+
+## Using systemctl to run the Bun React project
+
+In order for a proxy server to effectively work, there must always be an instance of your Bun app running in the background. This can be done using .service files and systemctl on Ubuntu 22.
+
+First, create a bun react project using:
+
+```
+bun create react-app [name]
+```
+
+This should create a directory named whatever you put in `[name]`
+
+Next, we need to create a bash script to run `bun start` in the proper directory so that our service can easily restart the app if needed. Create the bash script using:
+
+```
+nano run.sh
+```
+
+Paste the following code into the `.sh` script file you just created:
+
+```bash
+#! /bin/bash
+source ${HOME}/.bashrc
+
+cd /home/notis/Code/notis/code/frontend
+export NODE_ENV=development
+bun start
+```
+
+Next, create a .service file to always have the Bun app using:
+
+```
+sudo nano /lib/systemd/system/[service_name].service
+```
+
+NOTE: You can replace `[service_name]` with whatever your service will be called. For this example, we called it `notis`
+
+Paste the following code into the `.service` file you just created:
+
+```
+[Unit]
+Description=Notis Development Webserver
+After=network.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+Restart=always
+RestartSec=1
+User=notis
+ExecStart=[path/to/script]/run.sh
+
+[Install]
+WantedBy=multi-user.target
+```
+
+NOTE: `User` may have to be changed to reflect the user that the Bun application is running on.
+
+Additionally, `ExecStart` may need to be changed based on where your script is located. For this example, our `run.sh` script is located in `/home/notis/Code/notis/code/scripts/run.sh`
+
+<!--
+To start the service, run the following two commands to (1) enable the service, and (2) automatically start the service when the machine boots up:
+-->
+Start the service using:
+
+```
+sudo systemctl start [service_name] && systemctl enable [service_name]
+```
+
+Now, check to ensure the service is running using:
+
+```
+sudo systemctl status [service_name]
+```
+
+If you were successful in the previous steps, it should output the following:
+
+```
+● notis.service - Notis Development Webserver
+     Loaded: loaded (/lib/systemd/system/notis.service; enabled; vendor preset: enabled)
+     Active: active (running) since Wed 2023-09-20 16:30:56 EDT; 11min ago
+   Main PID: 33398 (run.sh)
+      Tasks: 44 (limit: 19089)
+     Memory: 341.5M
+        CPU: 14.416s
+     CGroup: /system.slice/notis.service
+             ├─33398 /bin/bash /home/notis/Code/notis/code/scripts/run.sh
+             ├─33399 "npm start" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ""
+             ├─33415 sh -c "react-scripts start"
+             ├─33416 node /home/notis/Code/notis/code/frontend/node_modules/.bin/react-scripts start
+             └─33427 /usr/local/bin/node /home/notis/Code/notis/code/frontend/node_modules/react-scripts/scripts/start.js
+```
+
+NOTE: If you notice the webserver is displaying outdated information or elements, you can restart the server using:
+
+```
+sudo systemctl restart [service_name]
+```
+
+## Using systemctl to setup a NGINX proxy server
+
+Assuming NGINX is installed, create the following configuration file:
+
+```
+sudo nano /etc/nginx/conf.d/[service_name].conf
+```
+
+Paste the following lines into the `.conf` file you just created:
+
+```
+server {
+    location / {
+        proxy_pass http://localhost:3000/;
+    }
+}
+```
+
+Test the configuration file with:
+
+```
+sudo nginx -t
+```
+
+If you were successful in the previous steps, it should output the following:
+
+```
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+```
+
+Just as before, start the proxy server using:
+
+```
+sudo systemctl start nginx && systemctl enable nginx
+```
+
+Now, check to ensure the service is running using:
+
+```
+sudo systemctl status nginx
+```
+
+If you were successful in the previous steps, it should output the following:
+
+```
+● nginx.service - A high performance web server and a reverse proxy server
+     Loaded: loaded (/lib/systemd/system/nginx.service; enabled; vendor preset: enabled)
+     Active: active (running) since Wed 2023-09-20 14:12:58 EDT; 17min ago
+       Docs: man:nginx(8)
+    Process: 19201 ExecStartPre=/usr/sbin/nginx -t -q -g daemon on; master_process on; (code=exited, s>
+    Process: 19202 ExecStart=/usr/sbin/nginx -g daemon on; master_process on; (code=exited, status=0/S>
+   Main PID: 19203 (nginx)
+      Tasks: 17 (limit: 19089)
+     Memory: 13.6M
+        CPU: 50ms
+     CGroup: /system.slice/nginx.service
+```
+
+
+Now, find the IP address of your machine and visit:
+
+```
+http://[your_ip_address]
+```
+
+For example:
+[`http://163.11.236.128`](http://163.11.236.128)
+
+___
+# Relay Implementation
+
+First, clone the nostr-rs-relay into the VM using:
+
+```
+git clone -q https://git.sr.ht/\~gheartsfield/nostr-rs-relay && cd nostr-rs-relay
+``` 
+
+Second, we need to setup a container using the Dockerfile which can be done using:
+
+```
+docker build -t nostr-rs-relay .
+```
+
+The nostr-rs-relay uses a SQLite database. Create a directory for the database using: 
+
+```
+mkdir data
+```
+
+Finally, the relay can be configured and ran using:
+
+```
+sudo docker run -it -p 7000:8080 \ 
+--mount src=$(pwd)/config.toml,target=/usr/src/app/config.toml,type=bind \  
+--mount src=$(pwd)/data,target=/usr/src/app/db,type=bind \ 
+nostr-rs-relay:latest
+``` 
+
+Now, the docker should be setup and running properly. 
+
+## Useful Docker Commands
+
+| Description                                           | Command                            |
+| ----------------------------------------------------- | ---------------------------------- |
+| Check running containers                              | `sudo docker ps`                   |
+| Check all available containers                        | `sudo docker ps -a`                |
+| Check the logs of a container                         | `sudo docker logs [container_id]`  |
+| Start a container                                     | `sudo docker start [container_id]` |
+| Stop a container                                      | `sudo docker stop [container_id]`  |
+| Remove a container (the container must not be in use) | `sudo docker rm [container_id]`    |
+
+___
+# Relay Testing
+
+## NOSCL Installation
+
+NOSCL is a command-line NOSTR client that will allow for the relay to be tested easily. GO is necessary to use NOSCL. Install GO using:
+
+```
+sudo apt install golang -y
+```
+
+Now, install NOSCL using:
+
+```
+go install github.com/fiatjaf/noscl@latest
+```
+
+## NOSCL Usage
+
+First, navigate to your GO binary folder using `cd go/bin`
+
+Now, a relay has to be added to the NOSCL application. The example below adds a local host relay running on port 7000:
+
+```  
+./noscl relay add ws://localhost:7000
+```  
+
+Next, a private key needs to be generated to allow for messages to be sent to relays. This can be done using:
+
+```  
+./noscl key-gen
+``` 
+
+Now that a private key has been generated, set it as the usable NOSCL private key using:
+
+```   
+./noscl setprivate <hex private key>
+```  
+
+Everything is now set up. A simple message can be published by using:
+
+```  
+./noscl publish "hello world"
+``` 
+
+## SQLite Installation
+
+The nostr-rs-relay uses SQLite to store events. Install SQLite using:
+
+```  
+sudo apt install sqlite3
+```  
+
+## Querying the nostr-rs-relay Database
+
+To query the database, go to the directory where the `.db` output file is located. You can see everything in the event table using:
+
+```  
+sqlite3 nostr.db 'SELECT * FROM event'
+``` 
