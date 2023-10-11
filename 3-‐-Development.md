@@ -10,7 +10,7 @@ bun -g install nostr-tools
 
 ## Decoding Keys using [nostr-tools/nip19](https://github.com/nbd-wtf/nostr-tools/blob/master/nip19.ts)
 
-To actually use the Nostr protocol to publish and sign notes, keys must be formatted properly. However, Bech32 encoding that [NIP-19](https://github.com/nostr-protocol/nips/blob/master/19.md) outlines is not the proper formatting to be used in relays. Relays require the hex string of keys. You can convert from Bech32 to Hex using:
+To actually use the Nostr protocol to publish and sign notes, keys must be formatted properly. However, the Bech32 encoding that [NIP-19](https://github.com/nostr-protocol/nips/blob/master/19.md) uses is not the proper format for use in relays. Relays require the hex string of keys. You can convert from Bech32 to Hex using:
 
 ``` javascript
 import { nip19 } from 'nostr-tools'
