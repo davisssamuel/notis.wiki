@@ -6,7 +6,7 @@ Welcome to the Notis Docs, your go-to resource for comprehensive documentation o
 
 # About
 
-Notis is a cutting-edge private messenger that harnesses the power of the Nostr protocol to provide you with secure and efficient communication. Whether you're chatting with friends, colleagues, or family, Notis ensures your conversations stay private and protected.
+Notis is a cutting-edge private messenger that harnesses the power of the [Nostr protocol](https://nostr.com) to provide you with secure and efficient communication. Whether you're chatting with friends, colleagues, or family, Notis ensures your conversations stay private and protected.
 
 # Getting Started
 
