@@ -1,4 +1,6 @@
+<!--
 TODO: Since this section has been moved to architecture, this can probably turn into a more user-friendly set of mini-tutorials on how to use the app, which obviously will be easier to do once we develop the app more, so for now its fine to leave redundant if we want
+-->
 
 This section is dedicated to explaining how to use the app. It can include information on basic usage, advanced features, examples, and common use cases. Essentially, it guides users on how to make the most out of the app's functionalities.
 
