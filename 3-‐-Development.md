@@ -1,8 +1,10 @@
 This section outlines the development process. It includes guidelines on how to contribute, the code of conduct, information on reporting issues, and details about the overall development workflow including testing and debugging. This section helps ensure a smooth collaboration process among contributors.
 
-# Decoding Keys
+# nostr-tools module
 
-Install [nostr-tools](https://github.com/nbd-wtf/nostr-tools/tree/master) using:
+Notis makes use of a very helpful react module called [nostr-tools](https://github.com/nbd-wtf/nostr-tools/tree/master) , which provides a number of useful functions that allow much easier implementation of basic nostr client functionality
+
+Install nostr-tools using:
 
 ```
 bun -g install nostr-tools
@@ -322,3 +324,35 @@ To query the database, go to the directory where the `.db` output file is locate
 ```  
 sqlite3 nostr.db 'SELECT * FROM event'
 ``` 
+
+# APIs
+## QR Code Generation
+
+To generate QR codes for adding friends in nostr, we are using a free public QR code generating API called `api.qrserver.com`. To generate QR codes using this API, simply visit the following link in your code:
+```
+https://api.qrserver.com/v1/create-qr-code/?size=[width]x[height]&data=[data]
+```
+
+Replace the `[width]` and `[height]` parameters with integer values for the width and height of the QR code image you want.
+Replace the `[data]` parameter with whatever data you want to embed into the QR code.
+The API will return an image file for the generated QR code, which can be embedded into the `src` attribute of an `img` tag like so:
+``` jsx
+<img src={
+	"https://api.qrserver.com/v1/create-qr-code/?size=512x512&data=" + 
+	"This is a test"
+	}></img>
+```
+This `img` will render a QR code of size `512x512` with the embedded data being `This is a test`
+
+## Random Profile Picture Generation
+
+To generate random profile pictures for users without a profile picture added, we are using a free public API called `api.dicebar.com`. Simply visit the following link in your code:
+```
+https://api.dicebear.com/5.x/identicon/svg?seed=[seed]
+```
+
+Replace the `[seed]` parameter with whatever seed you want to use to generate the random image. 
+The API will return an image file for the generated random picture, which can be embedded into the `src` attribute of an `img` tag like so:
+``` jsx
+<img className="profile-image" src={'https://api.dicebear.com/5.x/identicon/svg?seed=' + Math.random()}></img>
+```
