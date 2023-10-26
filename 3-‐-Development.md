@@ -356,3 +356,13 @@ The API will return an image file for the generated random picture, which can be
 ``` jsx
 <img className="profile-image" src={'https://api.dicebear.com/5.x/identicon/svg?seed=' + Math.random()}></img>
 ```
+
+# React Native
+
+# Setup
+
+We are going to use Expo to streamline mobile development using React Native for our app. In order to use Expo we must first have [Node.js](https://nodejs.org/en) installed (the LTS version). Then install Expo using
+
+```
+npx expo
+```
