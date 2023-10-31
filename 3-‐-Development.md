@@ -44,6 +44,63 @@ If the code was successful, it should output: `80360bdf97003c107eca7dbea9ba8a7cd
 This method works for all of the following key types:
 `nprofile`, `nevent`, `naddr`, `nrelay`, `nsec`, `npub`, `note`
 
+# @nostr-dev-kit/ndk module
+
+Notis makes use of another very helpful react module called [@nostr-dev-kit/ndk module](https://github.com/nostr-dev-kit/ndk) , which provides a number of useful functions that allow much easier implementation of basic nostr client functionality
+
+Install @nostr-dev-kit/ndk module using:
+
+```
+bun -g install @nostr-dev-kit/ndk
+```
+
+## Choosing a pool of relays
+
+In order for NDK for function properly within react, a pool of relays must be specified. To do so, paste the following code:
+```jsx
+const ndk = new NDK({
+	explicitRelayUrls: [
+		"wss://relay.damus.io",
+		"wss://atlas.nostr.land",
+		"wss://ca.purplerelay.com",
+		"wss://northamerica-northeast1.purplerelay.com"],
+});
+```
+
+Once this runs, a new NDK instance is created and ready to be used. Before being able to do anything with the relays, you must connect to them. Do so by using the following code:
+
+```jsx
+await ndk.connect();
+```
+
+## Querying for profile data
+
+To query the pool of selected relays for profile data, you will be using the ndk object you created above. To query for data, paste the following code:
+
+```jsx
+const usr = ndk.getUser({
+	npub: "npub1l9mg709fnx7pvcd0c29zdkffr3v4uu6re4tnp7x7vt9dsr580ffqlhk4j2"
+})
+```
+
+In this case, just replace the npub parameter with the public key of the profile you want to retrieve data for.
+This `usr` object now contains functions that can be called to perform certain actions for that user. To fetch profile data:
+
+```jsx
+usr.fetchProfile().then((profile) => {
+	console.log(profile);
+});
+```
+
+This `profile` object contains various pieces of data. For example:
+
+```json
+{
+    "name": "Notis Dev Test Profile",
+    "image": "https://void.cat/d/GQmo1W7DN9Mb5RcRkrFWvb.webp",
+    "about": "Test profile for the notis dev team"
+}
+```
 ___
 # Setting up the Proxy Server
 
