@@ -366,3 +366,31 @@ We are going to use Expo to streamline mobile development using React Native for
 ```
 npx expo
 ```
+
+# React Native Error Handling
+
+check the node.js version by using
+'''
+node -v
+'''
+If the currently used version is below version 16 then the project will not run. One way to fix this is to install a manager using
+'''
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
+'''
+Once the manager is installed switch to a newer node.js version by using
+'''
+nvm install 20
+'''
+
+If bun run web does not work for the project then it needs to be run using npx expo. Before being able to run the program run
+'''
+npm install
+'''
+Once that finishes, run
+'''
+sudo npm i undici -g
+'''
+Now, the project should be setup and all the necessary packages are installed. Run the project using
+'''
+npx expo --web -c
+'''
