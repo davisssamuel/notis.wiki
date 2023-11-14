@@ -1,25 +1,24 @@
-This section delves into the underlying structure and design of the project. It provides a high-level overview of the system architecture, key components, and any design patterns employed. This information is crucial for users who want a deeper understanding of how the project works.
+This section delves into the underlying structure and design of the project. It provides a high-level overview of the system architecture, key components, and any design patterns employed.
 
 ## 1 - Product Description
-This document provides an in-depth exploration of Nostr, a robust decentralized private messenger designed to offer users quick and easy communication, seamless file sharing, and even the ability to send cash to individual friends. Nostr also supports group chats, enabling multiple friends to engage in discussions within a single chat space. The application boasts an intuitive interface that facilitates effortless navigation between key sections, including a contact list, app settings, transaction history, and more.
+This document provides an in-depth exploration of Notis, a decentralized private messenger designed to offer users quick and easy communication. Notis also supports group chats, enabling multiple friends to engage in discussions within a single chat space. The application features an intuitive interface that facilitates effortless navigation between key sections, including a contact list, app settings, transaction history, and more.
 
 **Messaging and File Sharing**
 
-Nostr empowers users to send messages and share files with friends effortlessly. The application supports both text and multimedia messages, ensuring a rich communication experience. Users can share files, images, videos, and documents seamlessly. Emojis and stickers enhance expressiveness in conversations.
+Notis empowers users to send messages and share files with friends effortlessly. The application supports both text and multimedia messages, ensuring a rich communication experience. Users can share files, images, videos, and documents seamlessly.
 
 **Peer-to-Peer Payments**
 
-One standout feature of Nostr is its integrated payment functionality. Users can send and receive cash securely within the app. The payment process is straightforward: select a friend, specify the amount, and confirm the transaction. This capability adds a layer of convenience for users, allowing them to settle debts or make quick payments.
+One standout feature of Notis is its integrated payment functionality. Users can send and receive cash securely within the app. The payment process is straightforward: select a friend, specify the amount, and confirm the transaction.
 
 **Group Chats**
-
-Nostr facilitates group communication through group chats. Users can create chat groups and invite multiple friends to join. Group chats serve as centralized hubs for discussions, making it easy for friends to collaborate and share information collectively.
+Notis facilitates group communication through group chats. Users can create chat groups and invite multiple friends to join. 
 
 **User-Friendly Interface**
 
-Navigating Nostr is a breeze, thanks to its user-friendly interface. The app offers seamless transitions between various sections, ensuring an intuitive and enjoyable user experience. Users can effortlessly access their contact list, adjust app settings, review transaction history, and explore other features with ease.
+Notis offers seamless transitions between various sections, providing a simple interface. Users can effortlessly access their contact list, adjust app settings, review transaction history, and explore other features easily.
 
-**Decentralized Architecture**
+**Decentralized Architecture FIXME**
 
 Notably, Nostr follows a decentralized architecture that prioritizes user privacy. The application does not request any personal information from users during registration, such as phone numbers, email addresses, or even names. Instead, users have the freedom to share this information after signing up, preserving their anonymity and privacy. Nostr's commitment to user privacy aligns with the principles of decentralization, ensuring that personal data remains in the hands of the user.
 Nostr aims to redefine the private messaging landscape by providing a secure, feature-rich, and privacy-conscious platform. With its robust set of features and commitment to user privacy, Nostr is poised to become a go-to choice for individuals seeking private and decentralized communication.
