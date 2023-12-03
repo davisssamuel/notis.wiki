@@ -451,3 +451,11 @@ Now, the project should be setup and all the necessary packages are installed. R
 ```
 npx expo --web -c
 ```
+
+
+# Outstanding Issue: TextDecoder and TextEncoder..?
+If this is an issue where you try to run the app and get a TextEncoder or TextDecoer does not exist error, then it is most likely the nostr-tools module not working properly. For now, it is probably a bug that is yet to be fixed in the nostr-tools code. To fix it manually:
+- go to the file URL specified by the error. If there is no URL provided, it is most likely: `node_modules/nostr-tools/lib/cjs/index.js`
+- add `import { TextEncoder, TextDecoder } from "text-encoding";` to the very top
+
+Your issue should be solved now.
