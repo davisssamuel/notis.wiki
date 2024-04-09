@@ -44,6 +44,27 @@ If the code was successful, it should output: `80360bdf97003c107eca7dbea9ba8a7cd
 This method works for all of the following key types:
 `nprofile`, `nevent`, `naddr`, `nrelay`, `nsec`, `npub`, `note`
 
+## NIP-04 Deprecation [December 2023]
+
+In December 2023, [NIP-04](https://github.com/nostr-protocol/nips/blob/master/04.md) was deprecated in favor of [NIP-44](https://github.com/nostr-protocol/nips/blob/master/44.md) for encryption and decryption of notes and messages. This is due to NIP-04 not being a state of the art as it leaks metadata meaning private messages are not really private. NIP-44 uses the following steps for encryption:
+1. Calculate conversion key
+2. Generate a random 32-byte nonce
+3. Calculate message keys
+4. Add padding
+5. Calculate MAC
+6. Base64 encode   
+
+NIP-44 uses the following steps for decryption:
+1. Check the first character of the payload
+2. Decode base64
+3.  Calculate conversion keys
+4. Calculate message keys
+5. Calculate MAC
+6. Decrypt ciphertext
+7. Remove padding  
+
+Switching from NIP-04 to NIP-44 can be done easily by using the nostr-tools implementation of NIP-44 and replacing all uses of NIP-04 with nostr-tools NIP-44 in your project.
+
 # @nostr-dev-kit/ndk module
 
 Notis makes use of another very helpful react module called [@nostr-dev-kit/ndk module](https://github.com/nostr-dev-kit/ndk) , which provides a number of useful functions that allow much easier implementation of basic nostr client functionality
@@ -452,6 +473,71 @@ Now, the project should be setup and all the necessary packages are installed. R
 npx expo --web -c
 ```
 
+# Outstanding Issue: React Native to React Native Web
+React Native Web is designed to bridge the gap between React Native and React with all the components of React Native being implemented into React Native Web. React Native Web is intended to make porting mobile applications made with React Native to the web easier. However, as of writing this (9 April 2024), React Native Web is not complete enough to be used over React or even to easily switch over from React Native. If React Native Web is completed, these are the steps that can be taken to switch from React Native to React Native Web.
+First, create a new React Native project with:
+```
+npx react-native init DemoProject
+```
+Then, create all the necessary folders and files from the previous project including index.html and index.js. Next, install the dependencies with:
+```
+yarn add react-dom react-native-web
+yarn add --dev react-scripts
+```
+Then, add the following snippets to the named files:
+index.html
+```html
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width">
+        <title> Demo Project </title>
+    </head>
+    <body>
+        <div id="root"></div>
+    </body>
+</html>
+```
+index.native.js
+```javascript
+import {AppRegistry} from 'react-native';
+import App from './src/App';
+import {name as appName} from './src/app.json';
+
+AppRegistry.registerComponent(appName, () => App);
+```
+index.js
+```javascript
+import {AppRegistry} from 'react-native';
+import App from './App';
+ 
+AppRegistry.registerComponent('App', () => App);
+AppRegistry.runApplication('App', {rootTag: document.getElementById('root')});
+```
+App.js
+```javascript
+import React from 'react';
+import {SafeAreaView, StatusBar, Text, View} from 'react-native';
+ 
+const App = () => {
+ return (
+   <SafeAreaView>
+     <StatusBar />
+     <View>
+       <Text style={{fontSize: 24}}>Hello World</Text>
+     </View>
+   </SafeAreaView>
+ );
+};
+ 
+export default App;
+```
+Change the package.json scripts section to include:
+```
+"web": "react-scripts start"
+```
+After completing these steps, the application is ready for the web. However, as previously stated this does not currently work very well as many features are not ported to React Native Web, and depending on the size on the size of the project switching over packages and making corrections to certain libraries could be a lot more work than using a different framework.
 
 # Outstanding Issue: TextDecoder and TextEncoder..?
 If this is an issue where you try to run the app and get a TextEncoder or TextDecoer does not exist error, then it is most likely the nostr-tools module not working properly. For now, it is probably a bug that is yet to be fixed in the nostr-tools code. To fix it manually:
