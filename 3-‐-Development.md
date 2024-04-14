@@ -10,6 +10,18 @@ Install nostr-tools using:
 bun -g install nostr-tools
 ```
 
+## Choosing a Pool of Relays
+
+```Javascript
+import { SimplePool } from 'nostr-tools/pool'
+
+const pool = new SimplePool()
+
+let relays = ['relay1', 'relay2', 'relay3']
+```
+
+Publishing to relays is changed often so navigating to the Github is best for understanding.
+
 ## Decoding Keys using [nostr-tools/nip19](https://github.com/nbd-wtf/nostr-tools/blob/master/nip19.ts)
 
 To actually use the Nostr protocol to publish and sign notes, keys must be formatted properly. However, the Bech32 encoding that [NIP-19](https://github.com/nostr-protocol/nips/blob/master/19.md) uses is not the proper format for use in relays. Relays require the hex string of keys. You can convert from Bech32 to Hex using:
@@ -123,6 +135,30 @@ This `profile` object contains various pieces of data. For example:
 }
 ```
 ___
+
+# nostr-relaypool-ts
+
+A [Nostr RelayPool](https://github.com/adamritter/nostr-relaypool-ts) implementation in TypeScript with the goal being a simpler implementation than the nostr-tools simple pool. Install in your project with:
+```
+npm i nostr-relaypool
+```
+The usage is similar to the nostr-tools simple pool but makes publishing to multiple relays easier. Publishing to relays is changed often (as we are early in the development of the Nostr protocol) so navigating to Github is best for understanding.
+```Javascript
+import {RelayPool} from "nostr-relaypool";
+
+let relays = [
+  "wss://relay.damus.io",
+  "wss://nostr.fmt.wiz.biz",
+  "wss://nostr.bongbong.com",
+];
+
+let relayPool = new RelayPool(relays);
+```
+
+# nostr.watch API
+
+[nostr.watch](https://nostr.watch/relays/find) provides an [API](https://api.nostr.watch/) that can be used for choosing default relays to publish to. This can be helpful for publishing to relays since relays go offline frequently and this will keep an up-to-date list of online relays.
+
 # Setting up the Proxy Server
 
 Install NGINX using:
