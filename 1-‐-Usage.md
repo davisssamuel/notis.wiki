@@ -1,52 +1,28 @@
-<!--
-TODO: Since this section has been moved to architecture (section 3), this can probably turn into a more user-friendly set of mini-tutorials on how to use the app, which obviously will be easier to do once we develop the app more, so for now its fine to leave redundant if we want
--->
+# Usage
+> NOTE: If at any point you are having troubles logging in, fetching messaging data, or fetching profile data, then try *refreshing the page*. This will most likely fix all the issues going on. If this still does not fix the issues, Notis is most likely slowing down due to too many active users.
 
-This section is dedicated to explaining how to use the app. It can include information on basic usage, advanced features, examples, and common use cases. Essentially, it guides users on how to make the most out of the app's functionalities.
+## Generating a Private Key
 
-<!--
-- Basic Usage: Simple examples and explanations of the fundamental features.
-- Advanced Features: In-depth information on advanced functionalities and capabilities.
-- Examples and Code Snippets: Code samples to illustrate usage scenarios and best practices.
-- Common Use Cases: Practical examples of how the project can be applied in real-world scenarios.
--->
+If you do not already have a Nostr Key Pair, we recommend you use our built-in private key generator.
+## Using Notis to Generate a New Key Pair
 
-# Features
+At login, simply press `generate private key`, which will bring up a popup window with your new private key. At this point, you **must** save it somewhere. Losing your private key means losing access to your account. We recommend you copy it from the popup and save it in a password manager.
 
-**Login Dialog**
-- Account creation with email/password; app generates keys.
-- Private keys accessible in settings.
-- Pros: Simplified login; cons: potential need for a database.
+Once you've saved your private key, simply press `Login` to login with that key and begin using the App!
+## Using the Drawer
 
-**Messaging**
-- Users can upload images/files, react to messages, and block contacts.
-- Sent messages can be deleted.
-- Group chats can be created, and users added/reacted to.
+Once you enter Notis, you can press the icon in the upper left corner to access the drawer at any point. This will provide access to the different pages in the app including `Settings`, `Chats`, and `Contacts`. You can also Log our from the drawer.
+## Editing and Sharing Your Profile
 
-**Group Chat**
-- Create, name, and set a picture for group chats.
-- Manage users in group chats.
+Visiting the `Settings` page allows you to edit your public information. This includes a name, a biography, a profile image, and a profile banner image. The name and bio can be anything you want them to be. The image and banner fields must be links to images stored on the web in order for them to work. You cannot upload images to Notis.
 
-**Gallery**
-- A 'gallery' tab shows all photos and videos from chats.
+There are also ways to share your profile from within the settings page. You can easily copy your *public* key and share it with your friends. Alternatively, you can shore your QR code with your friends, which allows them to easily copy your public key.
+> REMEMBER: You you **NEVER** want to share your *private* key! Only your *public* key
+## Adding Contacts
 
-**Profile Customization**
-- Users can set a name instead of sharing a public key.
-- Profile pictures can be changed in profile settings.
+Visiting the `Contacts` page allows you to add new contacts to begin chatting. Simply press the `+` icon in the bottom right corner to bring up a popup window with fields to enter their public key, and an optional nickname. The key must be valid or else you will not be able to add the contact. Once a contact is added, it will immediately appear in your contacts list. Pressing on this contact opens a contact settings page. On this page, you can easily edit their nickname, copy their public key, block, or delete the contact. Blocking the contact will block their messages from appearing on your `Chats` page. Deleting the contact will remove it from your `Contacts` page.
+## Messaging
 
-**QR Code Key Sharing**
-- Users can show a QR code of their public key for in-person sharing.
-- Adding friends via QR code is possible through the contacts list.
+If you would like to begin messaging your contacts, simply visit the `Contacts` page, press a contact, and then press `Messages` to visit the messaging screen. This will allow you to begin sending messages. Type anything in the message field and press enter to send. At this point, the chat between you and that contact should appear on your `Chats` page. 
 
-**Contacts**
-- Users can view a contacts list with profile summaries and chat links.
-- Names and pictures can be assigned to contacts.
-- Contacts can be removed or blocked.
-
-**Search**
-- Search for chats, friends, or texts within a chat.
-
-<!--
-**Statuses**
-- Users can see the active status of contacts.
--->
+If at any point you receive a message from someone who is not in your contacts, the messaging screen provides two options to handle that messaging history. From the messaging screen, you can press `Edit Contact` to edit the contact of the person you are messaging. Alternatively, you can block the contact by pressing `Block`.
