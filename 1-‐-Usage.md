@@ -1,4 +1,3 @@
-# Usage
 > NOTE: If at any point you are having troubles logging in, fetching messaging data, or fetching profile data, then try *refreshing the page*. This will most likely fix all the issues going on. If this still does not fix the issues, Notis is most likely slowing down due to too many active users.
 
 ## Generating a Private Key
