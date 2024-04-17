@@ -1,8 +1,7 @@
 > NOTE: If at any point you are having troubles logging in, fetching messaging data, or fetching profile data, then try *refreshing the page*. This will most likely fix all the issues going on. If this still does not fix the issues, Notis is most likely slowing down due to too many active users.
 
-## Generating a Private Key
-
 If you do not already have a Nostr Key Pair, we recommend you use our built-in private key generator.
+
 ## Using Notis to Generate a New Key Pair
 
 At login, simply press `generate private key`, which will bring up a popup window with your new private key. At this point, you **must** save it somewhere. Losing your private key means losing access to your account. We recommend you copy it from the popup and save it in a password manager.
