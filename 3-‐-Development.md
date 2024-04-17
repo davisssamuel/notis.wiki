@@ -58,7 +58,7 @@ This method works for all of the following key types:
 
 ## NIP-04 Deprecation [December 2023]
 
-In December 2023, [NIP-04](https://github.com/nostr-protocol/nips/blob/master/04.md) was deprecated in favor of [NIP-44](https://github.com/nostr-protocol/nips/blob/master/44.md) for encryption and decryption of notes and messages. This is due to NIP-04 not being a state of the art as it leaks metadata meaning private messages are not really private. NIP-44 uses the following steps for encryption:
+In December 2023, [NIP-04](https://github.com/nostr-protocol/nips/blob/master/04.md) was deprecated in favor of [NIP-44 v2](https://github.com/nostr-protocol/nips/blob/master/44.md) for encryption and decryption of notes and messages. This is due to NIP-04 not being a state of the art as it leaks metadata meaning private messages are not really private. NIP-44 v2 uses the following steps for encryption:
 1. Calculate conversion key
 2. Generate a random 32-byte nonce
 3. Calculate message keys
@@ -66,7 +66,7 @@ In December 2023, [NIP-04](https://github.com/nostr-protocol/nips/blob/master/04
 5. Calculate MAC
 6. Base64 encode   
 
-NIP-44 uses the following steps for decryption:
+NIP-44 v2 uses the following steps for decryption:
 1. Check the first character of the payload
 2. Decode base64
 3.  Calculate conversion keys
@@ -136,6 +136,80 @@ This `profile` object contains various pieces of data. For example:
 ```
 ___
 
+## Querying for Message data
+
+```javascript
+async function queryMessages(pubkey, myPubKey, func, eose) {
+
+const ndk = new NDK({
+	explicitRelayUrls: getRelays()
+})
+await ndk.connect()
+
+ndk.subscribe([{
+	kinds: [4],
+	authors: [myPubKey],
+	},{
+	kinds: [4],
+	authors: [pubkey],
+}]).on("event", async (e) => {
+	if (((e.pubkey == myPubKey && e.tags[0][1] == pubkey) ||
+		(e.pubkey == pubkey && e.tags[0][1] == myPubKey)) &&
+		e.kind == 4)
+	{
+		func(e)
+	}
+}).on("eose", (e) => {
+	eose(e)
+})}
+```
+
+To query for message data between two users, we need to create two new listeners: one to listen for messages I sent to THEM:
+```javascript
+kinds: [4],
+authors: [myPubKey],
+```
+
+and for messages that THEY sent to ME:
+```javascript
+kinds: [4],
+authors: [pubkey],
+```
+
+Once we receive those messages, we need to have some extra filters in place to ensure no additional erroneous messages were returned. At that point, we can call the function passed in the parameters to handle the message event. 
+```javascript
+if (((e.pubkey == myPubKey && e.tags[0][1] == pubkey) ||
+		(e.pubkey == pubkey && e.tags[0][1] == myPubKey)) &&
+		e.kind == 4)
+	{
+		func(e)
+	}
+```
+## Querying for Contact data
+
+```javascript
+async function queryContacts(func) {
+	const ndk = new NDK({
+		explicitRelayUrls: getRelays()
+	})
+	await ndk.connect();
+
+ndk.subscribe({
+	kinds:[3],
+	authors:[await getPublicKeyHex()]
+}).on("event", (e) => {
+	func(e)
+})}
+```
+
+We only need one listener to query for contact information: Kind 3 events published by me:
+
+```javascript
+kinds:[3],
+authors:[await getPublicKeyHex()]
+```
+
+This automatically gives us only the most recent event to ensure we have the most up-to-date contacts list.
 # nostr-relaypool-ts
 
 A [Nostr RelayPool](https://github.com/adamritter/nostr-relaypool-ts) implementation in TypeScript with the goal being a simpler implementation than the nostr-tools simple pool. Install in your project with:
@@ -155,6 +229,7 @@ let relays = [
 let relayPool = new RelayPool(relays);
 ```
 
+We no longer use this, as we discovered ndk was able to handle multiple relays better than this library was able to
 # nostr.watch API
 
 [nostr.watch](https://nostr.watch/relays/find) provides an [API](https://api.nostr.watch/) that can be used for choosing default relays to publish to. This can be helpful for publishing to relays since relays go offline frequently and this will keep an up-to-date list of online relays.
@@ -167,20 +242,16 @@ Install NGINX using:
 sudo apt install nginx
 ```
 
-## Using systemctl to run the Bun React project
+## Using systemctl to run the React Native project
 
 In order for a proxy server to effectively work, there must always be an instance of your Bun app running in the background. This can be done using .service files and systemctl on Ubuntu 22.
 
-First, create a bun react project using:
-
+We used expo to render our app for the web, and the command to run the web app using bun is 
 ```
-bun create react-app [name]
+bun run web
 ```
 
-This should create a directory named whatever you put in `[name]`
-
-Next, we need to create a bash script to run `bun start` in the proper directory so that our service can easily restart the app if needed. Create the bash script using:
-
+Then, create a script called `run.sh`
 ```
 nano run.sh
 ```
@@ -191,15 +262,14 @@ Paste the following code into the `.sh` script file you just created:
 #! /bin/bash
 source ${HOME}/.bashrc
 
-cd /home/notis/Code/notis/code/frontend
-export NODE_ENV=development
-bun start
+cd <path>/<to>/<project>/<directory>
+bun run web
 ```
 
 Next, create a .service file to always have the Bun app using:
 
 ```
-sudo nano /lib/systemd/system/[service_name].service
+sudo nano /lib/systemd/system/[service name].service
 ```
 
 NOTE: You can replace `[service_name]` with whatever your service will be called. For this example, we called it `notis`
@@ -217,7 +287,7 @@ Type=simple
 Restart=always
 RestartSec=1
 User=notis
-ExecStart=[path/to/script]/run.sh
+ExecStart=<path>/<to>/<script>/run.sh
 
 [Install]
 WantedBy=multi-user.target
@@ -279,10 +349,11 @@ Paste the following lines into the `.conf` file you just created:
 ```
 server {
     location / {
-        proxy_pass http://localhost:3000/;
+        proxy_pass http://localhost:19006/;
     }
 }
 ```
+Note that 19006 is the default port expo uses for localhost
 
 Test the configuration file with:
 
@@ -332,11 +403,10 @@ Now, find the IP address of your machine and visit:
 http://[your_ip_address]
 ```
 
-For example:
-[`http://163.11.236.128`](http://163.11.236.128)
-
 ___
 # Relay Implementation
+
+### Old
 
 First, clone the nostr-rs-relay into the VM using:
 
@@ -367,7 +437,7 @@ nostr-rs-relay:latest
 
 Docker should be setup and running properly. 
 
-## Useful Docker Commands
+#### Useful Docker Commands
 
 | Description                                           | Command                            |
 | ----------------------------------------------------- | ---------------------------------- |
@@ -377,7 +447,29 @@ Docker should be setup and running properly.
 | Start a container                                     | `sudo docker start [container_id]` |
 | Stop a container                                      | `sudo docker stop [container_id]`  |
 | Remove a container (the container must not be in use) | `sudo docker rm [container_id]`    |
+#### SQLite Installation
 
+The nostr-rs-relay uses SQLite to store events. Install SQLite using:
+
+```  
+sudo apt install sqlite3
+```  
+
+#### Querying the nostr-rs-relay Database
+
+To query the database, go to the directory where the `.db` output file is located. You can see everything in the event table using:
+
+```  
+sqlite3 nostr.db 'SELECT * FROM event'
+``` 
+
+#### Issues with this implementation
+
+We were having isseus connecting to this relay from within our app. Nostr-tools and NDK did not seem to like it. We decided to move on from this implementation for a while. Once we began running into issues with the public relays we were using, we decided to try again to make our own relay using Umbrel.
+
+## New (Umbrel)
+
+We used a relatively new set of integrated software packages called [Umbrel](https://umbrel.com/). This allowed us to easily set up and install a nostr relay without any additional overhead. After installing Umbrel using the instructions on their site, we installed the relay application. It was up and running in no time. Using this relay was as simple as vusing ws://< machine ip >: 4848.
 ___
 # Relay Testing
 
@@ -402,7 +494,7 @@ First, navigate to your GO binary folder using `cd go/bin`
 Now, a relay has to be added to the NOSCL application. The example below adds a local host relay running on port 7000:
 
 ```  
-./noscl relay add ws://localhost:7000
+./noscl relay add ws://relay.url
 ```  
 
 Next, a private key needs to be generated to allow for messages to be sent to relays. This can be done using:
@@ -423,28 +515,12 @@ Everything is now set up. A simple message can be published by using:
 ./noscl publish "hello world"
 ``` 
 
-## SQLite Installation
-
-The nostr-rs-relay uses SQLite to store events. Install SQLite using:
-
-```  
-sudo apt install sqlite3
-```  
-
-## Querying the nostr-rs-relay Database
-
-To query the database, go to the directory where the `.db` output file is located. You can see everything in the event table using:
-
-```  
-sqlite3 nostr.db 'SELECT * FROM event'
-``` 
-
 # APIs
 ## QR Code Generation
 
 To generate QR codes for adding friends in nostr, we are using a free public QR code generating API called `api.qrserver.com`. To generate QR codes using this API, simply visit the following link in your code:
 ```
-https://api.qrserver.com/v1/create-qr-code/?size=[width]x[height]&data=[data]
+https://api.qrserver.com/<most recent version>/create-qr-code/?size=[width]x[height]&data=[data]
 ```
 
 Replace the `[width]` and `[height]` parameters with integer values for the width and height of the QR code image you want.
@@ -462,10 +538,11 @@ This `img` will render a QR code of size `512x512` with the embedded data being 
 
 To generate random profile pictures for users without a profile picture added, we are using a free public API called `api.dicebar.com`. Simply visit the following link in your code:
 ```
-https://api.dicebear.com/5.x/identicon/svg?seed=[seed]
+https://api.dicebear.com/<most recent version>.x/identicon/svg?seed=[seed]
 ```
 
-Replace the `[seed]` parameter with whatever seed you want to use to generate the random image. 
+Replace the `[seed]` parameter with whatever seed you want to use to generate the random image. In our case, we made the seed the user's public key so it was consistently the same if they did not have a profile picture added.
+
 The API will return an image file for the generated random picture, which can be embedded into the `src` attribute of an `img` tag like so:
 ``` jsx
 <img className="profile-image" src={'https://api.dicebear.com/5.x/identicon/svg?seed=' + Math.random()}></img>
@@ -475,7 +552,7 @@ The API will return an image file for the generated random picture, which can be
 
 # Setup
 
-We are going to use Expo to streamline mobile development using React Native for our app. In order to use Expo we must first have [Node.js](https://nodejs.org/en) installed (the LTS version). Then install Expo using
+We use Expo to streamline the development using React Native for our app. In order to use Expo we must first have [Node.js](https://nodejs.org/en) installed (the LTS version). Then install Expo using
 
 ```
 npx expo
@@ -575,9 +652,18 @@ Change the package.json scripts section to include:
 ```
 After completing these steps, the application is ready for the web. However, as previously stated this does not currently work very well as many features are not ported to React Native Web, and depending on the size on the size of the project switching over packages and making corrections to certain libraries could be a lot more work than using a different framework.
 
-# Outstanding Issue: TextDecoder and TextEncoder..?
+# Roadblock: Crypto dependencies on React Native Mobile
+
+We consistently ran into issues with the crypto library on react native. This kept us from being able to actually develop a mobile app that was able to excrypt and decrypt messages.
+
+Some issues we ran into along the way:
+#### Text Decoder and Text Encoder
 If this is an issue where you try to run the app and get a TextEncoder or TextDecoer does not exist error, then it is most likely the nostr-tools module not working properly. For now, it is probably a bug that is yet to be fixed in the nostr-tools code. To fix it manually:
 - go to the file URL specified by the error. If there is no URL provided, it is most likely: `node_modules/nostr-tools/lib/cjs/index.js`
 - add `import { TextEncoder, TextDecoder } from "text-encoding";` to the very top
 
 Your issue should be solved now.
+
+#### Polyfilling the Crypto.js Library
+
+Even after following several online tutorials and spending weeks attempting to solve issues with polyfilling, we were unable to find resolution. It did not seem like it was going to be as much of an issue as it was, since plenty of stack overflow posts and other wikis provided different solutions to our exact issue. Nothing seemed to work, however, which ended dup setting us back quite far. Ultimately, we settled on rendering the mobile application on the web in order to gain access to the crypto library. Once we made this decision, we were able to move forward with more efficient development. 
